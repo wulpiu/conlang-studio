@@ -34,6 +34,16 @@
 
 ## Установка и запуск
 
+### Готовые сборки (без Python)
+
+Скачай бинарник под свою ОС в разделе
+[Releases](https://github.com/wulpiu/conlang-studio/releases):
+
+- **Windows** — `ConLangStudio.exe`
+- **Linux (x86-64)** — `ConLangStudio-linux-x86_64`
+
+### Запуск из исходников
+
 Требуется Python 3.10+.
 
 ```bash
