@@ -32,6 +32,22 @@ _SUBJ_PN = {
     "it": (3, "sg"), "we": (1, "pl"), "they": (3, "pl"),
 }
 
+# русские предлоги → падеж, которым они управляют
+_PREP_CASE = {
+    # дательный
+    "к": "dat", "ко": "dat", "по": "dat", "благодаря": "dat", "согласно": "dat",
+    # творительный
+    "с": "ins", "со": "ins", "за": "ins", "под": "ins", "над": "ins",
+    "перед": "ins", "между": "ins",
+    # предложный
+    "о": "prep", "об": "prep", "обо": "prep", "при": "prep",
+    # родительный
+    "без": "gen", "для": "gen", "у": "gen", "до": "gen", "из": "gen",
+    "от": "gen", "около": "gen", "возле": "gen", "после": "gen",
+    # винительный (направление движения)
+    "в": "acc", "во": "acc", "на": "acc", "через": "acc", "про": "acc",
+}
+
 
 def _strip_punct(w: str) -> str:
     return w.strip(".,!?;:()[]«»\"'—-–")
@@ -176,13 +192,39 @@ class SentenceBuilderSection(BaseSection):
                 if pos == "verb":
                     seq[i] = (self._inflect_verb(surf, subj_pn), pos, w)
 
-        # прямое дополнение после глагола — в винительный падеж
+        # падежи существительных: по предлогам и по роли в предложении
         verb_idx = next((i for i, (s, p, w) in enumerate(seq) if p == "verb"), None)
-        if verb_idx is not None:
-            for i in range(verb_idx + 1, len(seq)):
-                surf, pos, w = seq[i]
-                if pos == "noun":
-                    seq[i] = (self._inflect_noun(w), pos, w)
+        noun_case = {}   # индекс существительного -> падеж
+        noun_after_verb = 0
+        pending_case = None  # падеж, заданный предлогом перед существительным
+        for i, (surf, pos, w) in enumerate(seq):
+            if pos == "" and w is None:
+                # не найденное в словаре слово: пробелы/пунктуация игнорируем,
+                # а предлог задаёт падеж следующему существительному
+                s = surf.strip().lower()
+                if s:
+                    pending_case = _PREP_CASE.get(s)
+            elif pos == "noun":
+                case = pending_case
+                if not case and verb_idx is not None and i > verb_idx:
+                    # без предлога: первое дополнение — вин., следующее — дат.
+                    case = "acc" if noun_after_verb == 0 else "dat"
+                    noun_after_verb += 1
+                noun_case[i] = case
+                if case:
+                    seq[i] = (self._inflect_noun(w, case), pos, w)
+                pending_case = None
+
+        # согласование прилагательных с определяемым существительным
+        for i, (surf, pos, w) in enumerate(seq):
+            if pos != "adjective":
+                continue
+            nidx = next((j for j in range(i + 1, len(seq)) if seq[j][1] == "noun"), None)
+            if nidx is None:
+                continue
+            nword = seq[nidx][2]
+            case = noun_case.get(nidx) or "nom"
+            seq[i] = (self._decline_adj(w.conword, nword.gender, nword.animacy, case), pos, w)
 
         # перестановка по базовому порядку слов
         ordered = self._apply_order(seq)
@@ -212,6 +254,8 @@ class SentenceBuilderSection(BaseSection):
     def _find_word(self, key: str):
         """Точное совпадение по словарю, иначе — по общему началу слова
         (чтобы «воду» нашло «вода», «вижу» нашло «видеть»)."""
+        if key in _PREP_CASE:
+            return None  # предлог не должен матчиться со словом
         if key in self._mapping:
             return self._mapping[key]
         best = None
@@ -288,8 +332,152 @@ class SentenceBuilderSection(BaseSection):
             return word + m
         return word + morph
 
-    def _inflect_noun(self, w) -> str:
-        """Склонение существительного в винительный падеж по роду и одушевлённости."""
+    def _decline_ru(self, w: str, gender: str, animacy: str, case: str) -> str:
+        """Встроенное русское склонение существительных (1/2/3 скл., разноскл. на -мя).
+
+        Используется, когда слово размечено по роду. Покрывает регулярные
+        существительные и основные исключения (беглые -ок/-ец, мать/дочь).
+        """
+        # беглая гласная в косвенных падежах: цветок→цветка, отец→отца
+        if gender == "m" and (case in ("gen", "dat", "ins", "prep")
+                              or (case == "acc" and animacy == "anim")):
+            if w.endswith("ок") and len(w) > 3:
+                w = w[:-2] + "к"
+            elif w.endswith("ец") and len(w) > 3:
+                w = w[:-2] + "ц"
+
+        # разносклоняемые на -мя (ср. род): имя→имени, время→времени
+        if w.endswith("мя") and gender == "n":
+            base = w[:-1] + "ен"
+            if case in ("gen", "dat", "prep"):
+                return base + "и"
+            if case == "ins":
+                return base + "ем"
+            return w  # им., вин.
+
+        # мать / дочь: наращение -ер- в косвенных падежах
+        if w in ("мать", "дочь") and gender == "f":
+            base = w[:-1] + "ер"
+            if case in ("gen", "dat", "prep"):
+                return base + "и"
+            if case == "ins":
+                return base + "ью"
+            return w
+
+        # 1-е склонение: -а/-я (ж. и м. род)
+        if w.endswith(("а", "я")) and gender in ("f", "m"):
+            soft = w.endswith("я")
+            stem = w[:-1]
+            if case == "gen":
+                return stem + ("и" if soft else "ы")
+            if case in ("dat", "prep"):
+                return stem + "е"
+            if case == "acc":
+                return stem + ("ю" if soft else "у")
+            if case == "ins":
+                return stem + ("ей" if soft else "ой")
+            return w  # им.
+
+        # 2-е склонение: м. род на согласную / -ь / -й
+        if gender == "m":
+            soft = w.endswith(("ь", "й"))
+            stem = w[:-1] if soft else w
+            if case == "gen":
+                return stem + ("я" if soft else "а")
+            if case == "dat":
+                return stem + ("ю" if soft else "у")
+            if case == "acc":
+                return stem + ("я" if soft else "а") if animacy == "anim" else w
+            if case == "ins":
+                return stem + ("ем" if soft else "ом")
+            if case == "prep":
+                return stem + "е"
+            return w  # им.
+
+        # 2-е склонение: ср. род на -о/-е
+        if gender == "n":
+            soft = w.endswith("е")
+            stem = w[:-1]
+            if case == "gen":
+                return stem + ("я" if soft else "а")
+            if case == "dat":
+                return stem + ("ю" if soft else "у")
+            if case == "acc":
+                return w  # вин. = им.
+            if case == "ins":
+                return stem + ("ем" if soft else "ом")
+            if case == "prep":
+                return stem + "е"
+            return w  # им.
+
+        # 3-е склонение: ж. род на -ь
+        if gender == "f" and w.endswith("ь"):
+            stem = w[:-1]
+            if case in ("gen", "dat", "prep"):
+                return stem + "и"
+            if case == "ins":
+                return stem + "ью"
+            return w  # им., вин.
+
+        return w
+
+    def _decline_adj_ru(self, w: str, gender: str, animacy: str, case: str) -> str:
+        """Русское склонение полного прилагательного по роду/падежу/одушевлённости."""
+        if not gender:
+            return w
+        soft = w.endswith("ий")
+        stem = w[:-2] if w.endswith(("ый", "ий", "ой")) else w
+
+        def gen_mn():  # род./вин.одуш. муж. и среднего
+            return stem + ("его" if soft else "ого")
+
+        if case == "nom":
+            if gender == "f":
+                return stem + ("яя" if soft else "ая")
+            if gender == "n":
+                return stem + ("ее" if soft else "ое")
+            return w  # муж. род — исходная форма
+        if case == "acc":
+            if gender == "f":
+                return stem + ("юю" if soft else "ую")
+            if gender == "n":
+                return stem + ("ее" if soft else "ое")
+            return gen_mn() if animacy == "anim" else w
+        if case == "gen":
+            if gender == "f":
+                return stem + ("ей" if soft else "ой")
+            return gen_mn()
+        if case == "dat":
+            if gender == "f":
+                return stem + ("ей" if soft else "ой")
+            return stem + ("ему" if soft else "ому")
+        if case == "ins":
+            if gender == "f":
+                return stem + ("ей" if soft else "ой")
+            return stem + ("им" if soft else "ым")
+        if case == "prep":
+            if gender == "f":
+                return stem + ("ей" if soft else "ой")
+            return stem + ("ем" if soft else "ом")
+        return w
+
+    def _decline_adj(self, conword: str, gender: str, animacy: str, case: str) -> str:
+        """Согласует прилагательное с существительным (род/падеж)."""
+        if gender:
+            return self._decline_adj_ru(conword, gender, animacy, case)
+        cats = {g.cat_type: g for g in self._s.lang.morphology.gram_categories}
+        c = cats.get("case")
+        v = next((x for x in c.values if x.abbr == case), None) if c else None
+        morph = self._suf(v, "adjective") if v else ""
+        return self._apply_morph(conword, morph)
+
+    def _inflect_noun(self, w, case_abbr: str = "acc") -> str:
+        """Склонение существительного по падежу.
+
+        Слова, размеченные по роду, склоняются встроенным русским движком
+        (1/2/3 склонение, одушевлённость, беглые гласные). Иначе применяется
+        морфема категории (suffixes / suffix).
+        """
         conword = w.conword
         gender = w.gender
         animacy = w.animacy
@@ -297,18 +485,12 @@ class SentenceBuilderSection(BaseSection):
         case = cats.get("case")
         if not case:
             return conword
-        acc = next((x for x in case.values if x.abbr == "acc"), None)
-        if acc:
-            # 1-е склонение (жен./муж. род на -а/-я): вин. = -у/-ю
-            if conword.endswith(("а", "я")) and gender in ("f", "m"):
-                return self._apply_morph(conword, self._suf(acc, "noun"))
-            # одушевлённый мужской род (на согласную): вин. = род. падеж
-            if gender == "m" and animacy == "anim":
-                gen = next((x for x in case.values if x.abbr == "gen"), None)
-                if gen:
-                    return self._apply_morph(conword, self._suf(gen, "noun"))
-        # муж./ср. неодуш. (и 3-е склонение на -ь): вин. = им.
-        return conword
+        if gender:
+            return self._decline_ru(conword, gender, animacy, case_abbr)
+        v = next((x for x in case.values if x.abbr == case_abbr), None)
+        if not v:
+            return conword
+        return self._apply_morph(conword, self._suf(v, "noun"))
 
     def _apply_order(self, seq):
         """Перемещает глаголы согласно базовому порядку слов."""
