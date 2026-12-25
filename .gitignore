@@ -15,6 +15,10 @@ venv/
 *.clng
 _backup/
 
+# Примеры языков — публикуем в репозитории
+!examples/
+!examples/*.clng
+
 # Logs / temp
 *.log
 *.tmp
