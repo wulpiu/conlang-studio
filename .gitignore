@@ -1,0 +1,24 @@
+# Bytecode
+__pycache__/
+*.pyc
+
+# Virtualenv
+.venv/
+venv/
+
+# Project data (user language files)
+*.clng
+_backup/
+
+# Logs / temp
+*.log
+*.tmp
+nohup.out
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
