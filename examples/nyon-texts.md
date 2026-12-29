@@ -7,6 +7,8 @@
 
 **Условные обозначения глосс:** НАСТ `-i` · ПРОШ `-tat` · БУД `-tar` · МН `-r`
 · ОБ `-m` (объект) · ТВОР `le` · ИНФ `-ish` · алломорф `-əm` (после `-h`/`-sh`).
+Слогостроение — **CV(C)**: двух согласных подряд на стыке нет, между согласной основой
+и согласным суффиксом встаёт связка `-i-` (`sev` → `sevitat`, не `*sevtat`).
 
 | ключевой корень | значение | этимология (звуковой символизм) |
 |---|---|---|
@@ -30,16 +32,16 @@
 **Ньонский**
 
 > 1. Lusk. Grəb nir. Tap-i.
-> 2. Vimus rat-tat. Hurn əp ish-tat tup.
-> 3. Vimus vor-tat: «Əp tup!»
-> 4. Vimus vis-tat hurn. Vimus sev-tat hurn.
-> 5. Vash! Fum! Urs vrak-tat vimus.
-> 6. Vimus vor-tat: «Təi!» Urs tar-tat.
-> 7. Vimus vek-tat trəsk. Trəsk ers-i.
-> 8. Le sheik vimus zash-tat urs. Kalpa. Tork.
-> 9. Pipi rat-tat. Pipi vis-tat tork. Siena.
-> 10. Pipi vor-tat: «Mi siena-i.»
-> 11. Vimus vor-tat: «Hei. Nəmi.»
+> 2. Vimus ratitat. Hurn əp ishitat tup.
+> 3. Vimus voritat: «Əp tup!»
+> 4. Vimus visitat hurn. Vimus sevitat hurn.
+> 5. Vash! Fum! Urs vrakitat vimus.
+> 6. Vimus voritat: «Təi!» Urs taritat.
+> 7. Vimus vekitat trəsk. Trəsk ers-i.
+> 8. Le sheik vimus zashitat urs. Kalpa. Tork.
+> 9. Pipi ratitat. Pipi visitat tork. Siena.
+> 10. Pipi voritat: «Mi siena-i.»
+> 11. Vimus voritat: «Hei. Nəmi.»
 > 12. Miar nir trəsk. Pasha. Lusk.
 
 **Подстрочник**
@@ -74,12 +76,12 @@
 
 **Заметки**
 
-- Порядок SVO: `Vimus vis-tat hurn` — человек увидел оленя.
-- Время: настоящее `-i`, прошедшее `-tat`, будущее `-tar` (`rat-i` / `rat-tat` / `rat-tar`).
+- Порядок SVO: `Vimus visitat hurn` — человек увидел оленя.
+- Время: настоящее `-i`, прошедшее `-tat`, будущее `-tar` (`rat-i` / `ratitat` / `ratitar`).
 - Нулевая деривация (существительное → глагол): `ers` (огонь) → `ers-i` (горит),
   `siena` (боль) → `siena-i` (больно).
 - Творительный — аналитическая частица `le` перед словом: `le sheik` (ножом).
-- Копула `ish` в прошедшем: `əp ish-tat tup` = след был здесь.
+- Копула `ish` в прошедшем: `əp ishitat tup` = след был здесь.
 - Команды — редуцированный (охотничий) слой: `hei`, `təi`, `nəmi`.
 
 ---
@@ -90,17 +92,17 @@
 
 **Ньонский**
 
-> 1. Ət ish-tat. Tak əm shor əm ers.
-> 2. Chari vor-tat: «Mi eh-i ers. Mi eh-i shor.»
-> 3. Ers phum-tat. Shor tap-tat. Grəb grəb-tat.
-> 4. Vimus ish-tat. Vimus tar-tat vis ers.
-> 5. Vimus sev-tat ers. Ers phum-tat vimus.
-> 6. Vimus vor-tat: «Ers aran. Ers nam.»
-> 7. Grath vor-tat: «Ers əm shor — chari.»
-> 8. Vimus vek-tat trəsk. Trəsk ers-i. Pasha.
+> 1. Ət ishitat. Tak əm shor əm ers.
+> 2. Chari voritat: «Mi eh-i ers. Mi eh-i shor.»
+> 3. Ers phumitat. Shor tapitat. Grəb grəbitat.
+> 4. Vimus ishitat. Vimus taritat vis ers.
+> 5. Vimus sevitat ers. Ers phumitat vimus.
+> 6. Vimus voritat: «Ers aran. Ers nam.»
+> 7. Grath voritat: «Ers əm shor — chari.»
+> 8. Vimus vekitat trəsk. Trəsk ers-i. Pasha.
 > 9. Nam amar. Nam vron. Nam vimus.
 > 10. Tsak nir. Tsak — fior, tap, urs.
-> 11. Vimus dar-tat: nam aran, tsak vash.
+> 11. Vimus daritat: nam aran, tsak vash.
 
 **Подстрочник**
 
@@ -132,7 +134,7 @@
 
 **Заметки**
 
-- Отрицание/«ничто» — частица `ət` перед сказуемым: `Ət ish-tat` = «не было».
+- Отрицание/«ничто» — частица `ət` перед сказуемым: `Ət ishitat` = «не было».
 - Союз «и» — связка `əm`: `tak əm shor əm ers` (камень и вода и огонь).
   В тесных перечислениях допустим асиндетон: `fior, tap, urs`.
 - `chari` — сакральный (тамплиерский) корень «суть, дух, магия».
@@ -151,7 +153,7 @@
 > 3. Tsak — fior: nir, ət tup.
 > 4. Tsak — tap: tap-i, tap pak.
 > 5. Tsak — urs: vrak-i, zash-i.
-> 6. Vimus dar-i: tsak — dolm. Tsak vis-i nam-m, sev-i nam-m.
+> 6. Vimus dar-i: tsak — dolm. Tsak vis-i nam-im, sev-i nam-im.
 > 7. Vimus wəs-i tsak. Vimus təi-i, tup-i.
 > 8. Amar — aran. Vron — aran. Nam — aran.
 > 9. Oros chari nam. Tsak — ət-nam.
@@ -182,7 +184,7 @@
 
 **Заметки**
 
-- `-m` (объект) включается, когда без него неясно: `Tsak vis-i nam-m` (чужой видит наше) —
+- `-m` (объект) включается, когда без него неясно: `Tsak vis-i nam-im` (чужой видит наше) —
   объект-местоимение здесь выражен суффиксом, а не порядком.
 - Отрицание «не-» — присоединяемая частица `ət`: `ət tup` (не здесь), `ət-nam` (чужое).
 - Настоящее время как вневременная константа: `tsak vrak-i` (чужой нападает — всегда).
@@ -201,7 +203,7 @@
 > 6. Nam amar. Nam moami.
 > 7. Mi lumo-i wi. Mi omo-i wi.
 > 8. Lusk, shain nir.»
-> 9. Pipi ish-tat. Fior vor-tat. Ət vash.
+> 9. Pipi ishitat. Fior voritat. Ət vash.
 
 **Подстрочник**
 
@@ -241,12 +243,12 @@
 **Ньонский**
 
 > 1. Lusk. Fum. Shain nir.
-> 2. Moami lusk-tat. Pipi rat-tat.
-> 3. Murg! Moami vek-tat trəsk. Pasha... ət.
-> 4. Moami mam-tat sharg. Pipi mam-tat. Aran!
-> 5. Papi vor-tat: «Mi rat-tar kor korkis. Mi rat-tar vek ers.»
+> 2. Moami luskitat. Pipi ratitat.
+> 3. Murg! Moami vekitat trəsk. Pasha... ət.
+> 4. Moami mamitat sharg. Pipi mamitat. Aran!
+> 5. Papi voritat: «Mi ratitar kor korkis. Mi ratitar vek ers.»
 > 6. Grath: «Nam vimus, nam lusk, nam aran.»
-> 7. Papi rat-tat. Moami mam-tat.
+> 7. Papi ratitat. Moami mamitat.
 > 8. Trəsk ers-i. Pasha ish-i. Lusk ish-i. Nam.
 
 **Подстрочник**
@@ -273,7 +275,7 @@
 
 **Заметки**
 
-- Будущее — суффикс `-tar`: `rat-tar` (пойду), `vek-tar` (разожгу).
+- Будущее — суффикс `-tar`: `ratitar` (пойду), `vekitar` (разожгу).
 - `ət` как самостоятельный ответ «нет».
 - Предикатное «есть/быть» — глагол `ish`: `pasha ish-i` (зола есть).
 - «Растопить/разжечь» — каузатив от `ers`/`trəsk` через `vek` (зажечь).
@@ -292,21 +294,27 @@
 
 **Грамматические решения, закреплённые текстами:**
 
-1. **Время** — суффиксы: настоящее `-i`, прошедшее `-tat`, будущее `-tar`
-   (`mi sev-i` я хочу · `mi sev-tat` я хотел · `mi sev-tar` я буду хотеть).
+1. **Слогостроение CV(C) и связка `-i-`.** Двух согласных подряд на стыке морфем быть
+   не должно: между согласной основой и согласным суффиксом вставляется гласная связка
+   `-i-`. Отсюда алломорфы: прош. `-tat` / `-itat`, буд. `-tar` / `-itar`, мн. `-r` / `-ir`,
+   объект `-m` / `-im` (`sev` → `sevi-tat`, `vor` → `vori-tat`, `vimus` → `vimusir`,
+   `nam` → `nami-m`). Гласные суффиксы (`-i`, `-ish`, `-əm`) стыка не ломают и связки не требуют.
+2. **Время** — суффиксы: настоящее `-i`, прошедшее `-tat`, будущее `-tar`
+   (`mi sev-i` я хочу · `mi sevitat` я хотел · `mi sevitar` я буду хотеть).
    Форма глагола одна для всех лиц — по лицу/числу глагол не согласуется.
-2. **Союз «и»** — связка `əm` (`tak əm shor əm ers`); в тесных перечислениях — асиндетон.
-3. **Отрицание** — частица `ət`: отдельное слово (`ət tup` не здесь) или префикс
+3. **Союз «и»** — связка `əm` (`tak əm shor əm ers`); в тесных перечислениях — асиндетон.
+4. **Отрицание** — частица `ət`: отдельное слово (`ət tup` не здесь) или префикс
    (`ət-nam` не-своё).
-4. **Объект** — суффикс `-m`, только когда порядок SVO не разводит субъект и объект.
-5. **Прилагательные** — три степени, **не согласуются** с существительным:
+5. **Объект** — суффикс `-m` (`-im` после согласной), только когда порядок SVO не разводит
+   субъект и объект.
+6. **Прилагательные** — три степени, **не согласуются** с существительным:
    обычная (Ø), сравнительная `-ion`, наивысшая `-ərion`
    (`dolm` глупый · `dolm-ion` глупее · `dolm-ərion` глупейший; род/число не меняют форму).
-6. **Копула** `ish` обязательна для «есть/быть», но опускается в именных формулах-восклицаниях
+7. **Копула** `ish` обязательна для «есть/быть», но опускается в именных формулах-восклицаниях
    (`Nam amar. Nam moami.`).
-7. **Притяжательность** `am-` + местоимение: `am-mi` (мой), `am-wi` (твой), `am-ie` (его),
+8. **Притяжательность** `am-` + местоимение: `am-mi` (мой), `am-wi` (твой), `am-ie` (его),
    ставится перед определяемым: `am-mi amar` (мой дом).
-8. **Числительные** — пятеричный счёт «по пальцам одной руки»: `i` 1, `wa` 2, `ku` 3,
+9. **Числительные** — пятеричный счёт «по пальцам одной руки»: `i` 1, `wa` 2, `ku` 3,
    `ses` 4, `lek` 5 (= рука, от `lekia`), `walek` 10 (= две руки). 6–9 = `lek əm N`
    («рука и N»): `lek əm i` 6 … `lek əm ses` 9.
 
@@ -318,5 +326,5 @@
 
 - личные клитики при глаголе (есть ли `mi sev-i` → `sev-i-mi` в беглой речи);
 - вид (совершенный/несовершенный — в v3.0 не маркируется);
-- придаточные (пока только прямая речь `vor-tat: «…»`);
+- придаточные (пока только прямая речь `voritat: «…»`);
 - термины родства сверх `moami / papi / nana / tata` (брат, сестра).
