@@ -498,23 +498,23 @@
           {
             "name": "Мужской",
             "abbr": "m",
-            "suffix": "",
+            "suffix": "-iu",
             "suffixes": {},
-            "notes": ""
+            "notes": "идентификатор мужского рода: iuliu — мужчина (iul + -iu)"
           },
           {
             "name": "Женский",
             "abbr": "f",
-            "suffix": "",
+            "suffix": "-ia",
             "suffixes": {},
-            "notes": ""
+            "notes": "идентификатор женского рода: iania — женщина, tsiria — ночь (др. форма -a: iana)"
           },
           {
             "name": "Средний",
             "abbr": "n",
-            "suffix": "",
+            "suffix": "-io",
             "suffixes": {},
-            "notes": ""
+            "notes": "идентификатор среднего рода: ionio — трава (ion + -io)"
           }
         ],
         "notes": ""
@@ -1108,7 +1108,7 @@
       "gram_values": {},
       "gender": "f",
       "animacy": "",
-      "etymology": "стрекотание сверчков (tsi-ri) + -a; созвучно Ciri",
+      "etymology": "tsir «сверчок/стрекот» + -ia (жен. идентификатор); созвучно Ciri",
       "notes": "звуковой символизм"
     },
     {
@@ -1135,6 +1135,45 @@
       "gender": "",
       "animacy": "",
       "etymology": "заимствованная абстракция (тамплиерский слой)",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "iuliu",
+      "localword": "мужчина",
+      "pos_id": "noun",
+      "definition": "мужчина",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "m",
+      "animacy": "",
+      "etymology": "iul + -iu (идентификатор муж. рода)",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "iania",
+      "localword": "женщина",
+      "pos_id": "noun",
+      "definition": "женщина (древн. iana)",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "f",
+      "animacy": "",
+      "etymology": "ian + -ia (идентификатор жен. рода); древн. форма iana",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "ionio",
+      "localword": "трава",
+      "pos_id": "noun",
+      "definition": "трава",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "n",
+      "animacy": "",
+      "etymology": "ion + -io (идентификатор ср. рода)",
       "notes": "звуковой символизм"
     },
     {
@@ -2129,6 +2168,13 @@
         "affix_type": "suffix",
         "meaning": "наивысшая степень прилагательного",
         "applies_to": "adjective",
+        "notes": ""
+      },
+      {
+        "form": "-ia/-iu/-io",
+        "affix_type": "suffix",
+        "meaning": "идентификатор рода: жен./муж./средн. (iania женщина, iuliu мужчина, ionio трава); древн. жен. -a",
+        "applies_to": "noun",
         "notes": ""
       },
       {
