@@ -1121,6 +1121,45 @@
       "notes": "звуковой символизм"
     },
     {
+      "conword": "san",
+      "localword": "солнце",
+      "pos_id": "noun",
+      "definition": "солнце, свет",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "сухое тёплое «саа»",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "nok",
+      "localword": "ночь",
+      "pos_id": "noun",
+      "definition": "ночь",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "глухой тёмный гул",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "mun",
+      "localword": "рука",
+      "pos_id": "noun",
+      "definition": "рука",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "хват, «мять»",
+      "notes": "звуковой символизм"
+    },
+    {
       "conword": "vir",
       "localword": "думать",
       "pos_id": "verb",
@@ -1300,6 +1339,45 @@
       "gender": "",
       "animacy": "",
       "etymology": "звук высекания искры кремнём",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "rat",
+      "localword": "идти",
+      "pos_id": "verb",
+      "definition": "идти",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "топот ног по камню «рат-рат»",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "lek",
+      "localword": "есть, кушать",
+      "pos_id": "verb",
+      "definition": "есть, кушать",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "чавканье",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "dal",
+      "localword": "давать",
+      "pos_id": "verb",
+      "definition": "давать",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "короткое движение передачи",
       "notes": "звуковой символизм"
     },
     {
@@ -1488,6 +1566,19 @@
       "notes": ""
     },
     {
+      "conword": "far",
+      "localword": "повсюду, далеко",
+      "pos_id": "adverb",
+      "definition": "повсюду, далеко",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "протяжный выдох",
+      "notes": ""
+    },
+    {
       "conword": "le",
       "localword": "творительный падеж (частица)",
       "pos_id": "particle",
@@ -1615,6 +1706,19 @@
       "gender": "",
       "animacy": "",
       "etymology": "команда, редуцированный слог",
+      "notes": ""
+    },
+    {
+      "conword": "ta",
+      "localword": "а / да и",
+      "pos_id": "conjunction",
+      "definition": "а / да и",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "противительно-присоединительный союз (контраст)",
       "notes": ""
     }
   ],
