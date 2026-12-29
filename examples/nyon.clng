@@ -496,25 +496,25 @@
         "cat_type": "gender",
         "values": [
           {
-            "name": "Мужской",
-            "abbr": "m",
-            "suffix": "-iu",
-            "suffixes": {},
-            "notes": "идентификатор мужского рода: iuliu — мужчина (iul + -iu)"
-          },
-          {
             "name": "Женский",
             "abbr": "f",
-            "suffix": "-ia",
+            "suffix": "-a / -ia",
             "suffixes": {},
-            "notes": "идентификатор женского рода: iania — женщина, tsiria — ночь (др. форма -a: iana)"
+            "notes": "родовая гласная -a; со связочной -i- → -ia. Куча старых слов на -a (kalpa кровь, olena рана, pasha зола, tork сыпь), производные/новые — на -ia (lekia рука, tsiria ночь, iania женщина; др. iana)"
+          },
+          {
+            "name": "Мужской",
+            "abbr": "m",
+            "suffix": "-u / -iu",
+            "suffixes": {},
+            "notes": "родовая гласная -u; со связкой -iu: iuliu мужчина"
           },
           {
             "name": "Средний",
             "abbr": "n",
-            "suffix": "-io",
+            "suffix": "-o / -io",
             "suffixes": {},
-            "notes": "идентификатор среднего рода: ionio — трава (ion + -io)"
+            "notes": "родовая гласная -o; со связкой -io: ionio трава"
           }
         ],
         "notes": ""
@@ -592,16 +592,42 @@
       "notes": "звуковой символизм"
     },
     {
-      "conword": "amar",
-      "localword": "дом",
+      "conword": "mar",
+      "localword": "обитель",
       "pos_id": "noun",
-      "definition": "дом, обитель, крепость",
+      "definition": "обитель, дом, храм",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "глухой гул стен",
+      "etymology": "ровное гудение родных стен",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "amar",
+      "localword": "дом",
+      "pos_id": "noun",
+      "definition": "дом, жилище (от mar)",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "mar «обитель» + a-; глухой гул стен",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "kaer",
+      "localword": "крепость",
+      "pos_id": "noun",
+      "definition": "крепость, укрепление",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "P: бритт. caer «крепость»; ср. kar «машина»",
       "notes": "звуковой символизм"
     },
     {
@@ -1167,13 +1193,13 @@
       "conword": "diana",
       "localword": "богиня",
       "pos_id": "noun",
-      "definition": "богиня (исключение)",
+      "definition": "богиня, божество",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "f",
       "animacy": "",
-      "etymology": "исключение: жен. род на -a, а не -ia (нерегулярное слово)",
+      "etymology": "сакральное имя; жен. род на -a (сакр. слог d-), ср. iana",
       "notes": "звуковой символизм"
     },
     {
@@ -2184,9 +2210,16 @@
         "notes": ""
       },
       {
-        "form": "-ia/-iu/-io",
+        "form": "-a/-ia/-u/-iu/-o/-io",
         "affix_type": "suffix",
-        "meaning": "идентификатор рода: жен./муж./средн. (iania женщина, iuliu мужчина, ionio трава); древн. жен. -a",
+        "meaning": "родовая гласная (a/u/o) со связочной -i-: kalpa кровь, lekia рука, iuliu мужчина, ionio трава",
+        "applies_to": "noun",
+        "notes": ""
+      },
+      {
+        "form": "kaer-",
+        "affix_type": "prefix",
+        "meaning": "крепость, укрепление (в топонимах): Kaerpet «крепость-место»",
         "applies_to": "noun",
         "notes": ""
       },
