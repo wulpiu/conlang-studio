@@ -1,9 +1,9 @@
 {
-  "name": "Ньонский",
+  "name": "Ньонский (ariok)",
   "local_language": "Русский",
-  "author": "Ренар Альба (Андрей Даница)",
-  "description": "Эргативно-абсолютивный язык рыцарского романа XII века. Горная страна Ньон между Испанией и Италией. Исконные корни рождаются из звука, жеста и ощущения — звукоподражание.",
-  "version": "1.0",
+  "author": "Андрей Даница (Ренар Альба)",
+  "description": "Язык горного народа-изолята Ньон (королевство Альба, историческая Шотландия, 900–1286). Корневая лексика создана на звуковом символизме: каждый корень восходит к звуку или образу — удар, скрип, кряхтение, вздох. Слог двух слоёв: полный CVC (быт) и редуцированный (охотничий).",
+  "version": "2.0",
   "phonology": {
     "vowels": [
       {
@@ -57,39 +57,27 @@
         "notes": ""
       },
       {
-        "symbol": "ɛ",
+        "symbol": "ə",
         "height": "mid",
-        "backness": "front",
+        "backness": "central",
         "rounded": false,
         "nasal": false,
         "long": false,
-        "grapheme": "ae",
-        "notes": "открытое [э], архаичный торжественный звук"
+        "grapheme": "ə",
+        "notes": "шва — редуцированный гласный"
       }
     ],
     "consonants": [
       {
-        "symbol": "p",
-        "place": "bilabial",
+        "symbol": "k",
+        "place": "velar",
         "manner": "stop",
         "voiced": false,
         "aspirated": false,
         "palatalized": false,
         "labialized": false,
         "ejective": false,
-        "grapheme": "p",
-        "notes": ""
-      },
-      {
-        "symbol": "b",
-        "place": "bilabial",
-        "manner": "stop",
-        "voiced": true,
-        "aspirated": false,
-        "palatalized": false,
-        "labialized": false,
-        "ejective": false,
-        "grapheme": "b",
+        "grapheme": "k",
         "notes": ""
       },
       {
@@ -105,63 +93,27 @@
         "notes": ""
       },
       {
-        "symbol": "d",
+        "symbol": "p",
+        "place": "bilabial",
+        "manner": "stop",
+        "voiced": false,
+        "aspirated": false,
+        "palatalized": false,
+        "labialized": false,
+        "ejective": false,
+        "grapheme": "p",
+        "notes": ""
+      },
+      {
+        "symbol": "r",
         "place": "alveolar",
-        "manner": "stop",
+        "manner": "trill",
         "voiced": true,
         "aspirated": false,
         "palatalized": false,
         "labialized": false,
         "ejective": false,
-        "grapheme": "d",
-        "notes": ""
-      },
-      {
-        "symbol": "k",
-        "place": "velar",
-        "manner": "stop",
-        "voiced": false,
-        "aspirated": false,
-        "palatalized": false,
-        "labialized": false,
-        "ejective": false,
-        "grapheme": "k",
-        "notes": ""
-      },
-      {
-        "symbol": "ɡ",
-        "place": "velar",
-        "manner": "stop",
-        "voiced": true,
-        "aspirated": false,
-        "palatalized": false,
-        "labialized": false,
-        "ejective": false,
-        "grapheme": "g",
-        "notes": ""
-      },
-      {
-        "symbol": "f",
-        "place": "labiodental",
-        "manner": "fricative",
-        "voiced": false,
-        "aspirated": false,
-        "palatalized": false,
-        "labialized": false,
-        "ejective": false,
-        "grapheme": "f",
-        "notes": ""
-      },
-      {
-        "symbol": "v",
-        "place": "labiodental",
-        "manner": "fricative",
-        "voiced": true,
-        "aspirated": false,
-        "palatalized": false,
-        "labialized": false,
-        "ejective": false,
-        "grapheme": "v",
+        "grapheme": "r",
         "notes": ""
       },
       {
@@ -174,54 +126,6 @@
         "labialized": false,
         "ejective": false,
         "grapheme": "s",
-        "notes": ""
-      },
-      {
-        "symbol": "z",
-        "place": "alveolar",
-        "manner": "fricative",
-        "voiced": true,
-        "aspirated": false,
-        "palatalized": false,
-        "labialized": false,
-        "ejective": false,
-        "grapheme": "z",
-        "notes": ""
-      },
-      {
-        "symbol": "ʃ",
-        "place": "postalveolar",
-        "manner": "fricative",
-        "voiced": false,
-        "aspirated": false,
-        "palatalized": false,
-        "labialized": false,
-        "ejective": false,
-        "grapheme": "š",
-        "notes": "шелест, шорох"
-      },
-      {
-        "symbol": "tʃ",
-        "place": "postalveolar",
-        "manner": "affricate",
-        "voiced": false,
-        "aspirated": false,
-        "palatalized": false,
-        "labialized": false,
-        "ejective": false,
-        "grapheme": "č",
-        "notes": "чириканье"
-      },
-      {
-        "symbol": "h",
-        "place": "glottal",
-        "manner": "fricative",
-        "voiced": false,
-        "aspirated": false,
-        "palatalized": false,
-        "labialized": false,
-        "ejective": false,
-        "grapheme": "h",
         "notes": ""
       },
       {
@@ -249,18 +153,6 @@
         "notes": ""
       },
       {
-        "symbol": "r",
-        "place": "alveolar",
-        "manner": "trill",
-        "voiced": true,
-        "aspirated": false,
-        "palatalized": false,
-        "labialized": false,
-        "ejective": false,
-        "grapheme": "r",
-        "notes": "дрожащий, как исп. perro"
-      },
-      {
         "symbol": "l",
         "place": "alveolar",
         "manner": "lateral",
@@ -271,6 +163,126 @@
         "ejective": false,
         "grapheme": "l",
         "notes": ""
+      },
+      {
+        "symbol": "v",
+        "place": "labiodental",
+        "manner": "fricative",
+        "voiced": true,
+        "aspirated": false,
+        "palatalized": false,
+        "labialized": false,
+        "ejective": false,
+        "grapheme": "v",
+        "notes": ""
+      },
+      {
+        "symbol": "w",
+        "place": "labiovelar",
+        "manner": "approximant",
+        "voiced": true,
+        "aspirated": false,
+        "palatalized": false,
+        "labialized": false,
+        "ejective": false,
+        "grapheme": "w",
+        "notes": ""
+      },
+      {
+        "symbol": "h",
+        "place": "glottal",
+        "manner": "fricative",
+        "voiced": false,
+        "aspirated": false,
+        "palatalized": false,
+        "labialized": false,
+        "ejective": false,
+        "grapheme": "h",
+        "notes": ""
+      },
+      {
+        "symbol": "g",
+        "place": "velar",
+        "manner": "stop",
+        "voiced": true,
+        "aspirated": false,
+        "palatalized": false,
+        "labialized": false,
+        "ejective": false,
+        "grapheme": "g",
+        "notes": ""
+      },
+      {
+        "symbol": "f",
+        "place": "labiodental",
+        "manner": "fricative",
+        "voiced": false,
+        "aspirated": false,
+        "palatalized": false,
+        "labialized": false,
+        "ejective": false,
+        "grapheme": "f",
+        "notes": ""
+      },
+      {
+        "symbol": "d",
+        "place": "alveolar",
+        "manner": "stop",
+        "voiced": true,
+        "aspirated": false,
+        "palatalized": false,
+        "labialized": false,
+        "ejective": false,
+        "grapheme": "d",
+        "notes": ""
+      },
+      {
+        "symbol": "b",
+        "place": "bilabial",
+        "manner": "stop",
+        "voiced": true,
+        "aspirated": false,
+        "palatalized": false,
+        "labialized": false,
+        "ejective": false,
+        "grapheme": "b",
+        "notes": ""
+      },
+      {
+        "symbol": "ʃ",
+        "place": "postalveolar",
+        "manner": "fricative",
+        "voiced": false,
+        "aspirated": false,
+        "palatalized": false,
+        "labialized": false,
+        "ejective": false,
+        "grapheme": "sh",
+        "notes": "диграф sh — самостоятельная фонема"
+      },
+      {
+        "symbol": "t͡s",
+        "place": "alveolar",
+        "manner": "affricate",
+        "voiced": false,
+        "aspirated": false,
+        "palatalized": false,
+        "labialized": false,
+        "ejective": false,
+        "grapheme": "ts",
+        "notes": "диграф ts — самостоятельная фонема"
+      },
+      {
+        "symbol": "z",
+        "place": "alveolar",
+        "manner": "fricative",
+        "voiced": true,
+        "aspirated": false,
+        "palatalized": false,
+        "labialized": false,
+        "ejective": false,
+        "grapheme": "z",
+        "notes": ""
       }
     ],
     "prosody": {
@@ -279,41 +291,31 @@
       "tone_count": 0,
       "tone_names": [],
       "length_phonemic": false,
-      "notes": "силовое ударение — как выпад меча"
+      "notes": "алфавит «ariok» — по частотности первых пяти букв"
     },
     "phonotactics": {
-      "syllable_template": "(C)(C)V(C)",
-      "max_onset": 2,
-      "max_coda": 1,
+      "syllable_template": "(C)V(C)(C)",
+      "max_onset": 1,
+      "max_coda": 2,
       "vowel_harmony": false,
       "harmony_type": "",
       "forbidden_clusters": [],
-      "notes": "кластеры tr/pr/br/šr/tš; преобладают открытые слоги"
+      "notes": "два слоя: полный CVC/CVCC (бытовой) и редуцированный открытый (охотничий). kh/ph/th — не диграфы, два звука"
     },
     "phoneme_rules": [
       {
-        "chars": "ae",
-        "pronun": "ɛ",
-        "priority": 10
-      },
-      {
-        "chars": "kh",
-        "pronun": "x",
-        "priority": 10
-      },
-      {
-        "chars": "š",
+        "chars": "sh",
         "pronun": "ʃ",
-        "priority": 5
+        "priority": 10
       },
       {
-        "chars": "č",
-        "pronun": "tʃ",
-        "priority": 5
+        "chars": "ts",
+        "pronun": "t͡s",
+        "priority": 10
       },
       {
-        "chars": "g",
-        "pronun": "ɡ",
+        "chars": "ə",
+        "pronun": "ə",
         "priority": 1
       }
     ],
@@ -322,7 +324,7 @@
   "morphology": {
     "lang_type": {
       "primary": "agglutinative",
-      "notes": "суффиксы падежей, префиксы времени"
+      "notes": "суффиксы времени, префиксы-исключения a-/em-"
     },
     "morpheme_types": {
       "has_prefixes": true,
@@ -336,9 +338,9 @@
     },
     "morph_processes": [
       {
-        "process_type": "dissimilation",
-        "condition": "lir- перед плавным r или l",
-        "rule": "lir- → lilli-"
+        "process_type": "assimilation",
+        "condition": "корень на гласную + суффикс на ту же гласную",
+        "rule": "V+V → V (слияние — правило хиатуса)"
       }
     ],
     "parts_of_speech": [
@@ -362,8 +364,7 @@
         "notes": "",
         "applicable_cats": [
           "Падеж",
-          "Число",
-          "Лицо"
+          "Число"
         ]
       },
       {
@@ -374,8 +375,7 @@
         "notes": "",
         "applicable_cats": [
           "Время",
-          "Лицо",
-          "Число"
+          "Вид"
         ]
       },
       {
@@ -385,15 +385,13 @@
         "pos_class": "content",
         "notes": "",
         "applicable_cats": [
-          "Род",
-          "Число",
           "Степень сравнения"
         ]
       },
       {
-        "id": "numeral",
-        "name_ru": "Числительное",
-        "name_en": "Numeral",
+        "id": "adverb",
+        "name_ru": "Наречие",
+        "name_en": "Adverb",
         "pos_class": "content",
         "notes": "",
         "applicable_cats": []
@@ -413,6 +411,22 @@
         "pos_class": "function",
         "notes": "",
         "applicable_cats": []
+      },
+      {
+        "id": "particle",
+        "name_ru": "Частица",
+        "name_en": "Particle",
+        "pos_class": "function",
+        "notes": "",
+        "applicable_cats": []
+      },
+      {
+        "id": "interjection",
+        "name_ru": "Междометие",
+        "name_en": "Interjection",
+        "pos_class": "function",
+        "notes": "",
+        "applicable_cats": []
       }
     ],
     "gram_categories": [
@@ -421,56 +435,25 @@
         "cat_type": "case",
         "values": [
           {
-            "name": "Абсолютив",
-            "abbr": "abs",
+            "name": "Номинатив",
+            "abbr": "nom",
             "suffix": "",
             "suffixes": {},
-            "notes": "базовая форма; агенс (кто действует)"
+            "notes": "голый корень; падеж считывается из порядка слов SVO"
           },
           {
-            "name": "Эргатив",
-            "abbr": "erg",
-            "suffix": "-ri",
-            "suffixes": {
-              "noun": "-ri",
-              "pronoun": "-r"
-            },
-            "notes": "пациенс — главный герой (ради кого действуют); у местоимений сокращённое -r"
-          },
-          {
-            "name": "Генитив",
-            "abbr": "gen",
-            "suffix": "-as",
+            "name": "Объект / цель",
+            "abbr": "acc",
+            "suffix": "-m",
             "suffixes": {},
-            "notes": "чей / откуда"
+            "notes": "маркер объекта, только когда иначе неясно подлежащее/дополнение"
           },
           {
-            "name": "Директив",
-            "abbr": "dir",
-            "suffix": "-she",
+            "name": "Творительный",
+            "abbr": "ins",
+            "suffix": "le ",
             "suffixes": {},
-            "notes": "куда / в направлении"
-          },
-          {
-            "name": "Датив",
-            "abbr": "dat",
-            "suffix": "-ni",
-            "suffixes": {},
-            "notes": "кому / для кого"
-          },
-          {
-            "name": "Аблатив",
-            "abbr": "abl",
-            "suffix": "-ta",
-            "suffixes": {},
-            "notes": "откуда / из чего"
-          },
-          {
-            "name": "Комитатив",
-            "abbr": "com",
-            "suffix": "-da",
-            "suffixes": {},
-            "notes": "с кем / вместе"
+            "notes": "частица le перед словом: le sheik = ножом"
           }
         ],
         "notes": ""
@@ -489,9 +472,9 @@
           {
             "name": "Множественное",
             "abbr": "pl",
-            "suffix": "-ish",
+            "suffix": "-r",
             "suffixes": {},
-            "notes": "-ish работает во всех падежах"
+            "notes": "vimus-r = люди"
           }
         ],
         "notes": ""
@@ -505,21 +488,21 @@
             "abbr": "m",
             "suffix": "",
             "suffixes": {},
-            "notes": "корень на гласную → -u, на согласную → -iu"
+            "notes": ""
           },
           {
             "name": "Женский",
             "abbr": "f",
             "suffix": "",
             "suffixes": {},
-            "notes": "корень на гласную → -a, на согласную → -ia"
+            "notes": ""
           },
           {
             "name": "Средний",
             "abbr": "n",
             "suffix": "",
             "suffixes": {},
-            "notes": "корень на гласную → -o, на согласную → -io"
+            "notes": ""
           }
         ],
         "notes": ""
@@ -529,53 +512,46 @@
         "cat_type": "tense",
         "values": [
           {
-            "name": "Настоящее / вечное",
+            "name": "Настоящее",
             "abbr": "pres",
-            "suffix": "",
+            "suffix": "-ta",
             "suffixes": {},
-            "notes": "без префикса; главное время клятв и признаний"
+            "notes": ""
           },
           {
             "name": "Прошедшее",
             "abbr": "past",
-            "suffix": "a-",
+            "suffix": "-tat",
             "suffixes": {},
-            "notes": "префикс a-, как в шумерском"
+            "notes": ""
           },
           {
             "name": "Будущее",
             "abbr": "fut",
-            "suffix": "i-",
+            "suffix": "a-",
             "suffixes": {},
-            "notes": "префикс i-"
+            "notes": "префикс-исключение a-"
           }
         ],
         "notes": ""
       },
       {
-        "name": "Лицо",
-        "cat_type": "person",
+        "name": "Вид",
+        "cat_type": "aspect",
         "values": [
           {
-            "name": "1 лицо",
-            "abbr": "1",
-            "suffix": "-ai",
+            "name": "Несовершенный",
+            "abbr": "impf",
+            "suffix": "",
             "suffixes": {},
             "notes": ""
           },
           {
-            "name": "2 лицо",
-            "abbr": "2",
-            "suffix": "-em",
+            "name": "Совершенный",
+            "abbr": "perf",
+            "suffix": "em-",
             "suffixes": {},
-            "notes": ""
-          },
-          {
-            "name": "3 лицо",
-            "abbr": "3",
-            "suffix": "-at",
-            "suffixes": {},
-            "notes": ""
+            "notes": "префикс-исключение em-"
           }
         ],
         "notes": ""
@@ -594,16 +570,16 @@
           {
             "name": "Сравнительная",
             "abbr": "comp",
-            "suffix": "-ion",
+            "suffix": "-is",
             "suffixes": {},
-            "notes": "по родам: ср. -ion / жен. -ian / муж. -in"
+            "notes": ""
           },
           {
             "name": "Превосходная",
             "abbr": "sup",
-            "suffix": "-irion",
+            "suffix": "-os",
             "suffixes": {},
-            "notes": "по родам: ср. -irion / жен. -anes / муж. -irios"
+            "notes": ""
           }
         ],
         "notes": ""
@@ -612,7 +588,449 @@
   },
   "words": [
     {
-      "conword": "shua",
+      "conword": "vimus",
+      "localword": "человек",
+      "pos_id": "noun",
+      "definition": "человек",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "ровное дыхание",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "amar",
+      "localword": "дом",
+      "pos_id": "noun",
+      "definition": "дом, обитель, крепость",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "глухой гул стен",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "aran",
+      "localword": "добро",
+      "pos_id": "noun",
+      "definition": "добро, благо",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "заимствованная абстракция (тамплиерский период)",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "chari",
+      "localword": "суть",
+      "pos_id": "noun",
+      "definition": "сердцевина, суть, дух, магия",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "сакральный тамплиерский корень",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "fior",
+      "localword": "ветер",
+      "pos_id": "noun",
+      "definition": "ветер",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "n",
+      "animacy": "anim",
+      "etymology": "дуновение «ф-ф»; одушевлённый, средний род",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "fum",
+      "localword": "туман",
+      "pos_id": "noun",
+      "definition": "туман / дым",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "омоним — древние не различали дым и туман",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "grath",
+      "localword": "вождь",
+      "pos_id": "noun",
+      "definition": "вождь, глава семьи",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "низкий резонирующий голос власти",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "grəb",
+      "localword": "гроза",
+      "pos_id": "noun",
+      "definition": "гроза, гром",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "раскат «гр-р»",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "hurn",
+      "localword": "олень",
+      "pos_id": "noun",
+      "definition": "олень",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "топот лёгких копыт",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "kalpa",
+      "localword": "кровь",
+      "pos_id": "noun",
+      "definition": "кровь",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "звук капающей густой жидкости",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "korkis",
+      "localword": "верёвка",
+      "pos_id": "noun",
+      "definition": "верёвка",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "скрип «коркис»",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "lusk",
+      "localword": "утро",
+      "pos_id": "noun",
+      "definition": "утро",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "шорох оседающей росы",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "murg",
+      "localword": "голод",
+      "pos_id": "noun",
+      "definition": "голод",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "урчание пустого желудка",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "olena",
+      "localword": "рана",
+      "pos_id": "noun",
+      "definition": "рана",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "вскрик боли",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "pasha",
+      "localword": "зола",
+      "pos_id": "noun",
+      "definition": "зола",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "тихий шелест оседающего пепла",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "phum",
+      "localword": "жара",
+      "pos_id": "noun",
+      "definition": "жара",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "выдох зноя «пх-х»",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "pipi",
+      "localword": "дитя",
+      "pos_id": "noun",
+      "definition": "дитя",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "короткий высокий писк детёныша",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "rwu",
+      "localword": "зверь",
+      "pos_id": "noun",
+      "definition": "зверь",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "низкий предупреждающий рык",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "sharg",
+      "localword": "добыча",
+      "pos_id": "noun",
+      "definition": "добыча",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "скребущий звук волочения туши",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "sheik",
+      "localword": "нож",
+      "pos_id": "noun",
+      "definition": "нож",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "свистящий звук режущего лезвия",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "sherom",
+      "localword": "философ",
+      "pos_id": "noun",
+      "definition": "философ",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "chari (→sher) + -om",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "sheromia",
+      "localword": "философия",
+      "pos_id": "noun",
+      "definition": "философия",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "sherom + -ia",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "shər",
+      "localword": "усталость",
+      "pos_id": "noun",
+      "definition": "усталость",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "звук шарканья ног",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "takomia",
+      "localword": "геология",
+      "pos_id": "noun",
+      "definition": "геология",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "tak + -om + -ia",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "tap",
+      "localword": "дождь",
+      "pos_id": "noun",
+      "definition": "дождь",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "звук падающих капель",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "tlak",
+      "localword": "кость",
+      "pos_id": "noun",
+      "definition": "кость",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "сухой стук кости о кость",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "tork",
+      "localword": "рана",
+      "pos_id": "noun",
+      "definition": "рана (глаг. основа)",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "звук треска/разрыва плоти",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "trəs",
+      "localword": "холод",
+      "pos_id": "noun",
+      "definition": "холод, мороз",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "дрожь «тр-с»",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "trəsk",
+      "localword": "костёр",
+      "pos_id": "noun",
+      "definition": "костёр",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "треск горящих дров",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "urs",
+      "localword": "хищник",
+      "pos_id": "noun",
+      "definition": "хищник",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "резкий звук хищного броска",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "vash",
+      "localword": "опасность",
+      "pos_id": "noun",
+      "definition": "опасность",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "резкий шипящий выдох-предупреждение",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "vron",
+      "localword": "стадо",
+      "pos_id": "noun",
+      "definition": "стадо",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "низкий совместный гул тел",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "əp",
+      "localword": "след",
+      "pos_id": "noun",
+      "definition": "след",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "мягкий звук отпечатка шага",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "tak",
+      "localword": "камень",
+      "pos_id": "noun",
+      "definition": "камень",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "inanim",
+      "etymology": "глухой стук «так»; неодушевлённый",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "shor",
       "localword": "вода",
       "pos_id": "noun",
       "definition": "вода",
@@ -620,12 +1038,12 @@
       "override_pronun": false,
       "gram_values": {},
       "gender": "f",
-      "animacy": "",
-      "etymology": "шум текущей воды «шу-у»",
-      "notes": "звукоподражательный корень"
+      "animacy": "inanim",
+      "etymology": "шум воды «ш-р»; женский род",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "aersiu",
+      "conword": "ers",
       "localword": "огонь",
       "pos_id": "noun",
       "definition": "огонь",
@@ -634,700 +1052,89 @@
       "gram_values": {},
       "gender": "m",
       "animacy": "",
-      "etymology": "треск и шипение пламени",
-      "notes": "звукоподражательный корень"
+      "etymology": "треск пламени; мужской род",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "fehio",
-      "localword": "ветер",
+      "conword": "tək",
+      "localword": "стук",
       "pos_id": "noun",
-      "definition": "ветер",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "n",
-      "animacy": "",
-      "etymology": "дуновение «ф-ф»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "tokio",
-      "localword": "камень",
-      "pos_id": "noun",
-      "definition": "камень",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "n",
-      "animacy": "",
-      "etymology": "глухой стук «ток»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "čiriu",
-      "localword": "птица",
-      "pos_id": "noun",
-      "definition": "птица",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "m",
-      "animacy": "",
-      "etymology": "чириканье «чир»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "šlipia",
-      "localword": "рыба",
-      "pos_id": "noun",
-      "definition": "рыба",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "плеск хвоста «шлип»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "rašio",
-      "localword": "дерево",
-      "pos_id": "noun",
-      "definition": "дерево",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "n",
-      "animacy": "",
-      "etymology": "шелест листвы «раш»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "ritio",
-      "localword": "человек",
-      "pos_id": "noun",
-      "definition": "человек",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "n",
-      "animacy": "",
-      "etymology": "ровное дыхание",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "ritiu",
-      "localword": "мужчина",
-      "pos_id": "noun",
-      "definition": "мужчина",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "m",
-      "animacy": "",
-      "etymology": "от rit- (человек) + муж. -u",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "blikio",
-      "localword": "глаз",
-      "pos_id": "noun",
-      "definition": "глаз, блеск",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "n",
-      "animacy": "",
-      "etymology": "блеск «блик»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "ayia",
-      "localword": "глаз",
-      "pos_id": "noun",
-      "definition": "глаз (орган)",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "взгляд, зрение",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "šepia",
-      "localword": "мудрость",
-      "pos_id": "noun",
-      "definition": "мудрость",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "тихий шёпот знания «шеп»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "aestasio",
-      "localword": "честь",
-      "pos_id": "noun",
-      "definition": "честь",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "n",
-      "animacy": "",
-      "etymology": "торжественный выдох «аэ»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "diasa",
-      "localword": "любовь",
-      "pos_id": "noun",
-      "definition": "любовь",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "биение сердца «диас»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "lemo",
-      "localword": "соль",
-      "pos_id": "noun",
-      "definition": "соль",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "причмокивание, вкус",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "domia",
-      "localword": "дама",
-      "pos_id": "noun",
-      "definition": "дама, госпожа",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "почтительный возглас",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "mekio",
-      "localword": "меч",
-      "pos_id": "noun",
-      "definition": "меч",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "n",
-      "animacy": "",
-      "etymology": "свист стали «мек»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "shaio",
-      "localword": "море",
-      "pos_id": "noun",
-      "definition": "море",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "n",
-      "animacy": "",
-      "etymology": "прибой «ша-а»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "lario",
-      "localword": "поле",
-      "pos_id": "noun",
-      "definition": "поле",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "n",
-      "animacy": "",
-      "etymology": "ровный гул простора",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "apaduo",
-      "localword": "солнце",
-      "pos_id": "noun",
-      "definition": "солнце",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "n",
-      "animacy": "",
-      "etymology": "ослепительный жар",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "ullia",
-      "localword": "волна",
-      "pos_id": "noun",
-      "definition": "волна",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "накат «улл»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "loia",
-      "localword": "цветок",
-      "pos_id": "noun",
-      "definition": "цветок",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "раскрытие лепестков",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "mar",
-      "localword": "крепость",
-      "pos_id": "noun",
-      "definition": "крепость",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "глухой камень стен",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "kapia",
-      "localword": "слеза",
-      "pos_id": "noun",
-      "definition": "слеза",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "капля «кап»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "trilia",
-      "localword": "день",
-      "pos_id": "noun",
-      "definition": "день",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "трель рассвета",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "omiu",
-      "localword": "бог",
-      "pos_id": "noun",
-      "definition": "бог",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "m",
-      "animacy": "",
-      "etymology": "гул небес «ом»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "dumio",
-      "localword": "дом",
-      "pos_id": "noun",
-      "definition": "дом",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "n",
-      "animacy": "",
-      "etymology": "уютный гул очага",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "tralio",
-      "localword": "мост",
-      "pos_id": "noun",
-      "definition": "мост",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "n",
-      "animacy": "",
-      "etymology": "скрип настила",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "arliu",
-      "localword": "брат",
-      "pos_id": "noun",
-      "definition": "брат",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "m",
-      "animacy": "",
-      "etymology": "ровное биение сердца",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "brizia",
-      "localword": "пчела",
-      "pos_id": "noun",
-      "definition": "пчела",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "жужжание «бзз»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "takio",
-      "localword": "посох",
-      "pos_id": "noun",
-      "definition": "посох",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "n",
-      "animacy": "",
-      "etymology": "стук о землю «так»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "graria",
-      "localword": "сила",
-      "pos_id": "noun",
-      "definition": "сила",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "напряжение мышц",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "brumia",
-      "localword": "мощь",
-      "pos_id": "noun",
-      "definition": "мощь",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "гром «брум»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "velvio",
-      "localword": "гриб",
-      "pos_id": "noun",
-      "definition": "гриб",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "n",
-      "animacy": "",
-      "etymology": "мягкое «вельв»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "estia",
-      "localword": "звезда",
-      "pos_id": "noun",
-      "definition": "звезда",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "искра",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "vikia",
-      "localword": "победа",
-      "pos_id": "noun",
-      "definition": "победа",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "воинский клич",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "šrilia",
-      "localword": "берёза",
-      "pos_id": "noun",
-      "definition": "берёза",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "шелест «шр»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "šrimiu",
-      "localword": "ковыль",
-      "pos_id": "noun",
-      "definition": "ковыль",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "m",
-      "animacy": "",
-      "etymology": "шелест «шр»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "vitiu",
-      "localword": "воин",
-      "pos_id": "noun",
-      "definition": "воин",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "m",
-      "animacy": "",
-      "etymology": "бой, битва",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "vexlia",
-      "localword": "стяг",
-      "pos_id": "noun",
-      "definition": "стяг, знамя",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "хлопанье ткани на ветру",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "eria",
-      "localword": "праздник",
-      "pos_id": "noun",
-      "definition": "праздник",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "радостный гул",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "šoria",
-      "localword": "одежда",
-      "pos_id": "noun",
-      "definition": "одежда",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "шорох ткани",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "orbio",
-      "localword": "колесо",
-      "pos_id": "noun",
-      "definition": "колесо",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "n",
-      "animacy": "",
-      "etymology": "кружение «орб»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "aerkio",
-      "localword": "корень",
-      "pos_id": "noun",
-      "definition": "корень",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "n",
-      "animacy": "",
-      "etymology": "цепляние за землю",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "lepeniu",
-      "localword": "внук",
-      "pos_id": "noun",
-      "definition": "внук",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "m",
-      "animacy": "",
-      "etymology": "лёгкие шаги ребёнка",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "albia",
-      "localword": "рассвет",
-      "pos_id": "noun",
-      "definition": "рассвет",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "белый свет «альб»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "yerio",
-      "localword": "год",
-      "pos_id": "noun",
-      "definition": "год",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "n",
-      "animacy": "",
-      "etymology": "круговорот",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "ulviu",
-      "localword": "волк",
-      "pos_id": "noun",
-      "definition": "волк",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "m",
-      "animacy": "",
-      "etymology": "вой «улв»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "vulpiu",
-      "localword": "лиса",
-      "pos_id": "noun",
-      "definition": "лиса",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "юркость «вульп»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "krakhiu",
-      "localword": "ворон",
-      "pos_id": "noun",
-      "definition": "ворон",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "m",
-      "animacy": "",
-      "etymology": "карканье «кра»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "skrikie",
-      "localword": "орёл",
-      "pos_id": "noun",
-      "definition": "орёл",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "пронзительный крик «скрик»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "arkania",
-      "localword": "добро",
-      "pos_id": "noun",
-      "definition": "добро",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "от arkan- (хороший)",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "havia",
-      "localword": "жизненная сила",
-      "pos_id": "noun",
-      "definition": "жизненная сила",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "f",
-      "animacy": "",
-      "etymology": "дыхание «хав»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "gular",
-      "localword": "пить",
-      "pos_id": "verb",
-      "definition": "пить",
+      "definition": "стук, сердцебиение",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "бульканье «гул»",
-      "notes": "звукоподражательный корень"
+      "etymology": "ритмичный стук «т-к»",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "hamar",
-      "localword": "есть",
-      "pos_id": "verb",
-      "definition": "есть",
+      "conword": "moami",
+      "localword": "мама",
+      "pos_id": "noun",
+      "definition": "мама",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "чавканье «хам»",
-      "notes": "звукоподражательный корень"
+      "etymology": "лепет младенца «мо-а-ми»",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "aytar",
+      "conword": "papi",
+      "localword": "папа",
+      "pos_id": "noun",
+      "definition": "папа",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "лепет младенца «па-пи»",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "siena",
+      "localword": "боль",
+      "pos_id": "noun",
+      "definition": "боль",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "стон «си-э»",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "vistar",
+      "localword": "сказание",
+      "pos_id": "noun",
+      "definition": "слово, сказание, миф",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "vis (видеть) + tar (мочь)",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "vir",
+      "localword": "думать",
+      "pos_id": "verb",
+      "definition": "думать",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "шептать внутри себя",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "vis",
       "localword": "видеть",
       "pos_id": "verb",
       "definition": "видеть",
@@ -1336,89 +1143,11 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "взгляд «ай»",
-      "notes": "звукоподражательный корень"
+      "etymology": "острый взгляд",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "hetar",
-      "localword": "хотеть",
-      "pos_id": "verb",
-      "definition": "хотеть",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "выдох желания",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "matar",
-      "localword": "знать",
-      "pos_id": "verb",
-      "definition": "знать",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "мысль",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "tamar",
-      "localword": "идти",
-      "pos_id": "verb",
-      "definition": "идти",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "шаги «там»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "satar",
-      "localword": "стоять",
-      "pos_id": "verb",
-      "definition": "стоять",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "неподвижность",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "šatar",
-      "localword": "гореть",
-      "pos_id": "verb",
-      "definition": "гореть",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "шипение огня «ш»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "hrertar",
-      "localword": "спать",
-      "pos_id": "verb",
-      "definition": "спать",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "храп «хрр»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "birar",
+      "conword": "vor",
       "localword": "говорить",
       "pos_id": "verb",
       "definition": "говорить",
@@ -1427,128 +1156,128 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "бормотание «бир»",
-      "notes": "звукоподражательный корень"
+      "etymology": "звук речи",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "hatar",
-      "localword": "давать",
+      "conword": "vrak",
+      "localword": "напасть",
       "pos_id": "verb",
-      "definition": "давать",
+      "definition": "напасть",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "протянутая рука",
-      "notes": "звукоподражательный корень"
+      "etymology": "резкий звук прыжка-удара",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "diasar",
-      "localword": "любить",
+      "conword": "zash",
+      "localword": "убить",
       "pos_id": "verb",
-      "definition": "любить",
+      "definition": "убить",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "биение сердца «диас»",
-      "notes": "звукоподражательный корень"
+      "etymology": "резкий смертельный удар",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "ostar",
-      "localword": "клясться",
+      "conword": "dar",
+      "localword": "знать",
       "pos_id": "verb",
-      "definition": "клясться",
+      "definition": "знать",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "торжественный обет",
-      "notes": "звукоподражательный корень"
+      "etymology": "держать в уме",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "pritar",
-      "localword": "бежать",
+      "conword": "khe",
+      "localword": "хотеть",
       "pos_id": "verb",
-      "definition": "бежать",
+      "definition": "хотеть",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "быстрые шаги «прит»",
-      "notes": "звукоподражательный корень"
+      "etymology": "кряхтение усилия",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "fumar",
-      "localword": "падать",
+      "conword": "kiras",
+      "localword": "любить (страсть)",
       "pos_id": "verb",
-      "definition": "падать",
+      "definition": "любить (страсть)",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "шум падения «фум»",
-      "notes": "звукоподражательный корень"
+      "etymology": "жар страсти",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "sisar",
-      "localword": "прятать",
+      "conword": "kor",
+      "localword": "тянуть",
       "pos_id": "verb",
-      "definition": "прятать",
+      "definition": "тянуть",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "шипение «с-с» (тише!)",
-      "notes": "звукоподражательный корень"
+      "etymology": "скрип верёвки (korkis)",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "tšakar",
-      "localword": "защищать",
+      "conword": "lumo",
+      "localword": "любить (тёплая любовь)",
       "pos_id": "verb",
-      "definition": "защищать",
+      "definition": "любить (тёплая любовь)",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "скрежет щита «тшак»",
-      "notes": "звукоподражательный корень"
+      "etymology": "тёплое гудение",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "hrakhar",
-      "localword": "просыпаться",
+      "conword": "omo",
+      "localword": "любить (платонически)",
       "pos_id": "verb",
-      "definition": "просыпаться",
+      "definition": "любить (платонически)",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "хриплое «хра»",
-      "notes": "звукоподражательный корень"
+      "etymology": "ровное «ом»",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "arar",
-      "localword": "будить",
+      "conword": "tar",
+      "localword": "мочь",
       "pos_id": "verb",
-      "definition": "будить",
+      "definition": "мочь",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "оклик «ар»",
-      "notes": "звукоподражательный корень"
+      "etymology": "корень «сила»",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "emtar",
+      "conword": "to",
       "localword": "быть",
       "pos_id": "verb",
       "definition": "быть",
@@ -1557,278 +1286,30 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "ровное «эм»",
-      "notes": "звукоподражательный корень"
+      "etymology": "от tak (камень) — твёрдость",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "behtar",
-      "localword": "блеять",
+      "conword": "vek",
+      "localword": "зажечь (огонь)",
       "pos_id": "verb",
-      "definition": "блеять",
+      "definition": "зажечь (огонь)",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "блеяние «бе-е»",
-      "notes": "звукоподражательный корень"
+      "etymology": "звук высекания искры кремнём",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "trumar",
-      "localword": "нести",
-      "pos_id": "verb",
-      "definition": "нести",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "натужное «трум»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "bular",
-      "localword": "кипеть",
-      "pos_id": "verb",
-      "definition": "кипеть",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "бульканье «бул»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "loitar",
-      "localword": "цвести",
-      "pos_id": "verb",
-      "definition": "цвести",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "раскрытие",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "plushitar",
-      "localword": "купаться",
-      "pos_id": "verb",
-      "definition": "купаться",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "плеск «плюш»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "kertsetar",
-      "localword": "качать",
-      "pos_id": "verb",
-      "definition": "качать",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "скрип «кер-тсет»",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "tohatar",
-      "localword": "застыть",
-      "pos_id": "verb",
-      "definition": "застыть",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "замирание",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "eratar",
-      "localword": "праздновать",
-      "pos_id": "verb",
-      "definition": "праздновать",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "радостный гул",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "šorar",
-      "localword": "одевать",
-      "pos_id": "verb",
-      "definition": "одевать",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "шорох ткани",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "ritar",
-      "localword": "быть мужественным",
-      "pos_id": "verb",
-      "definition": "быть мужественным",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "ровное дыхание воина",
-      "notes": "звукоподражательный корень"
-    },
-    {
-      "conword": "blik",
-      "localword": "яркий, блестящий",
-      "pos_id": "adjective",
-      "definition": "яркий, блестящий",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "блеск «блик»",
-      "notes": "корень; окончания по роду/степени"
-    },
-    {
-      "conword": "ahl",
-      "localword": "светлый",
-      "pos_id": "adjective",
-      "definition": "светлый",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "свет «аль»",
-      "notes": "корень; окончания по роду/степени"
-    },
-    {
-      "conword": "hav",
-      "localword": "живой",
-      "pos_id": "adjective",
-      "definition": "живой",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "дыхание «хав»",
-      "notes": "корень; окончания по роду/степени"
-    },
-    {
-      "conword": "blak",
-      "localword": "белый",
-      "pos_id": "adjective",
-      "definition": "белый",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "белизна «блак»",
-      "notes": "корень; окончания по роду/степени"
-    },
-    {
-      "conword": "arkan",
-      "localword": "хороший",
-      "pos_id": "adjective",
-      "definition": "хороший",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "одобрительный возглас",
-      "notes": "корень; окончания по роду/степени"
-    },
-    {
-      "conword": "en",
-      "localword": "новый",
-      "pos_id": "adjective",
-      "definition": "новый",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "свежесть",
-      "notes": "корень; окончания по роду/степени"
-    },
-    {
-      "conword": "dum",
-      "localword": "тёмный",
-      "pos_id": "adjective",
-      "definition": "тёмный",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "гул темноты «дум»",
-      "notes": "корень; окончания по роду/степени"
-    },
-    {
-      "conword": "plam",
-      "localword": "толстый",
-      "pos_id": "adjective",
-      "definition": "толстый",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "полнота «плам»",
-      "notes": "корень; окончания по роду/степени"
-    },
-    {
-      "conword": "sprul",
-      "localword": "острый",
-      "pos_id": "adjective",
-      "definition": "острый",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "всплеск «спрул»",
-      "notes": "корень; окончания по роду/степени"
-    },
-    {
-      "conword": "al",
-      "localword": "длинный",
-      "pos_id": "adjective",
-      "definition": "длинный",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "протяжённость «ал»",
-      "notes": "корень; окончания по роду/степени"
-    },
-    {
-      "conword": "ni",
+      "conword": "mi",
       "localword": "я",
       "pos_id": "pronoun",
       "definition": "я",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {
-        "Лицо": "1",
         "Число": "sg"
       },
       "gender": "",
@@ -1837,604 +1318,468 @@
       "notes": ""
     },
     {
-      "conword": "za",
+      "conword": "wi",
       "localword": "ты",
       "pos_id": "pronoun",
       "definition": "ты",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {
-        "Лицо": "2",
         "Число": "sg"
       },
       "gender": "",
       "animacy": "",
-      "etymology": "шипящий — вперёд, к тебе",
+      "etymology": "губной звук — вперёд",
       "notes": ""
     },
     {
-      "conword": "an",
-      "localword": "он/она",
+      "conword": "ie",
+      "localword": "он",
       "pos_id": "pronoun",
-      "definition": "он/она",
+      "definition": "он",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {
-        "Лицо": "3",
         "Число": "sg"
       },
-      "gender": "",
+      "gender": "m",
       "animacy": "",
-      "etymology": "небо, далёкое",
+      "etymology": "далёкое",
       "notes": ""
     },
     {
-      "conword": "nug",
+      "conword": "ia",
+      "localword": "она",
+      "pos_id": "pronoun",
+      "definition": "она",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {
+        "Число": "sg"
+      },
+      "gender": "f",
+      "animacy": "",
+      "etymology": "далёкое",
+      "notes": ""
+    },
+    {
+      "conword": "io",
+      "localword": "оно",
+      "pos_id": "pronoun",
+      "definition": "оно",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {
+        "Число": "sg"
+      },
+      "gender": "n",
+      "animacy": "",
+      "etymology": "далёкое",
+      "notes": ""
+    },
+    {
+      "conword": "miar",
       "localword": "мы",
       "pos_id": "pronoun",
       "definition": "мы",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {
-        "Лицо": "1",
         "Число": "pl"
       },
       "gender": "",
       "animacy": "",
-      "etymology": "расширение ni",
+      "etymology": "расширение mi",
       "notes": ""
     },
     {
-      "conword": "zak",
+      "conword": "wiar",
       "localword": "вы",
       "pos_id": "pronoun",
       "definition": "вы",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {
-        "Лицо": "2",
         "Число": "pl"
       },
       "gender": "",
       "animacy": "",
-      "etymology": "множество za",
+      "etymology": "расширение wi",
       "notes": ""
     },
     {
-      "conword": "ansh",
+      "conword": "ior",
       "localword": "они",
       "pos_id": "pronoun",
       "definition": "они",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {
-        "Лицо": "3",
         "Число": "pl"
       },
       "gender": "",
       "animacy": "",
-      "etymology": "множество an",
+      "etymology": "множество io",
       "notes": ""
     },
     {
-      "conword": "bas",
-      "localword": "один",
-      "pos_id": "numeral",
-      "definition": "один",
+      "conword": "dolm",
+      "localword": "глупый",
+      "pos_id": "adjective",
+      "definition": "глупый",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "",
-      "notes": "числа не склоняются"
+      "etymology": "глухой пустой стук по полому — «пусто внутри»",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "bin",
-      "localword": "два",
-      "pos_id": "numeral",
-      "definition": "два",
+      "conword": "nam",
+      "localword": "свой, наш",
+      "pos_id": "adjective",
+      "definition": "свой, наш",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "",
-      "notes": "числа не склоняются"
+      "etymology": "тёплый закрытый гул принадлежности",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "hel",
-      "localword": "три",
-      "pos_id": "numeral",
-      "definition": "три",
+      "conword": "tsak",
+      "localword": "чужой",
+      "pos_id": "adjective",
+      "definition": "чужой",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "",
-      "notes": "числа не склоняются"
+      "etymology": "резкий отвергающий шипящий звук",
+      "notes": "звуковой символизм"
     },
     {
-      "conword": "laim",
-      "localword": "четыре",
-      "pos_id": "numeral",
-      "definition": "четыре",
+      "conword": "nir",
+      "localword": "близко",
+      "pos_id": "adverb",
+      "definition": "близко",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "",
-      "notes": "числа не склоняются"
-    },
-    {
-      "conword": "boa",
-      "localword": "пять",
-      "pos_id": "numeral",
-      "definition": "пять",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "",
-      "notes": "числа не склоняются"
-    },
-    {
-      "conword": "sas",
-      "localword": "шесть",
-      "pos_id": "numeral",
-      "definition": "шесть",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "",
-      "notes": "числа не склоняются"
-    },
-    {
-      "conword": "samin",
-      "localword": "семь",
-      "pos_id": "numeral",
-      "definition": "семь",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "",
-      "notes": "числа не склоняются"
-    },
-    {
-      "conword": "tors",
-      "localword": "восемь",
-      "pos_id": "numeral",
-      "definition": "восемь",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "",
-      "notes": "числа не склоняются"
-    },
-    {
-      "conword": "belim",
-      "localword": "девять",
-      "pos_id": "numeral",
-      "definition": "девять",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "",
-      "notes": "числа не склоняются"
-    },
-    {
-      "conword": "kam",
-      "localword": "десять",
-      "pos_id": "numeral",
-      "definition": "десять",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "",
-      "notes": "числа не склоняются"
-    },
-    {
-      "conword": "basme",
-      "localword": "сто",
-      "pos_id": "numeral",
-      "definition": "сто",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "",
-      "notes": "числа не склоняются"
-    },
-    {
-      "conword": "asmil",
-      "localword": "тысяча",
-      "pos_id": "numeral",
-      "definition": "тысяча",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "",
-      "notes": "числа не склоняются"
-    },
-    {
-      "conword": "en",
-      "localword": "в / внутри",
-      "pos_id": "preposition",
-      "definition": "в / внутри",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "",
+      "etymology": "короткий предупреждающий шёпот",
       "notes": ""
     },
     {
-      "conword": "ak",
-      "localword": "с / вместе",
-      "pos_id": "preposition",
-      "definition": "с / вместе",
+      "conword": "tup",
+      "localword": "здесь",
+      "pos_id": "adverb",
+      "definition": "здесь",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "",
+      "etymology": "стук ноги о землю, указание места",
       "notes": ""
     },
     {
-      "conword": "ta",
-      "localword": "из / от",
-      "pos_id": "preposition",
-      "definition": "из / от",
+      "conword": "le",
+      "localword": "творительный падеж (частица)",
+      "pos_id": "particle",
+      "definition": "творительный падеж (частица)",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "",
+      "etymology": "le sheik = ножом",
       "notes": ""
     },
     {
-      "conword": "še",
-      "localword": "к / в направлении",
-      "pos_id": "preposition",
-      "definition": "к / в направлении",
+      "conword": "oros",
+      "localword": "только",
+      "pos_id": "particle",
+      "definition": "только",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "",
+      "etymology": "ограничение",
       "notes": ""
     },
     {
-      "conword": "nar",
-      "localword": "ради / для",
-      "pos_id": "preposition",
-      "definition": "ради / для",
+      "conword": "ət",
+      "localword": "нет / что",
+      "pos_id": "particle",
+      "definition": "нет / что",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "",
+      "etymology": "различаются интонацией",
       "notes": ""
     },
     {
-      "conword": "elu",
-      "localword": "над / сверху",
-      "pos_id": "preposition",
-      "definition": "над / сверху",
+      "conword": "ew",
+      "localword": "кто?",
+      "pos_id": "particle",
+      "definition": "кто?",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "",
+      "etymology": "вопросительный выдох",
       "notes": ""
     },
     {
-      "conword": "ura",
-      "localword": "под / снизу",
-      "pos_id": "preposition",
-      "definition": "под / снизу",
+      "conword": "hei",
+      "localword": "тихо!",
+      "pos_id": "interjection",
+      "definition": "тихо!",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "",
+      "etymology": "универсальный звук «шшш»; редуцированный слог",
       "notes": ""
     },
     {
-      "conword": "bre",
-      "localword": "перед / впереди",
-      "pos_id": "preposition",
-      "definition": "перед / впереди",
+      "conword": "alta",
+      "localword": "беги!",
+      "pos_id": "interjection",
+      "definition": "беги!",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "",
+      "etymology": "резкий взрывной выкрик",
       "notes": ""
     },
     {
-      "conword": "pro",
-      "localword": "за / позади",
-      "pos_id": "preposition",
-      "definition": "за / позади",
+      "conword": "təi",
+      "localword": "стой!",
+      "pos_id": "interjection",
+      "definition": "стой!",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "",
+      "etymology": "= tak «камень» — «стань твёрд, замри»",
       "notes": ""
     },
     {
-      "conword": "vel",
-      "localword": "между / среди",
-      "pos_id": "preposition",
-      "definition": "между / среди",
+      "conword": "wəs",
+      "localword": "прячься!",
+      "pos_id": "interjection",
+      "definition": "прячься!",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "",
+      "etymology": "шёпот укрытия",
       "notes": ""
     },
     {
-      "conword": "kren",
-      "localword": "через / сквозь",
-      "pos_id": "preposition",
-      "definition": "через / сквозь",
+      "conword": "nəmi",
+      "localword": "ко мне! / назад!",
+      "pos_id": "interjection",
+      "definition": "ко мне! / назад!",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "",
+      "etymology": "омоним — оба вектора ведут «к общине»",
       "notes": ""
     },
     {
-      "conword": "sem",
-      "localword": "до / вплоть до",
-      "pos_id": "preposition",
-      "definition": "до / вплоть до",
+      "conword": "altoi",
+      "localword": "туда!",
+      "pos_id": "interjection",
+      "definition": "туда!",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "",
-      "notes": ""
-    },
-    {
-      "conword": "na",
-      "localword": "или",
-      "pos_id": "conjunction",
-      "definition": "или",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "",
-      "notes": ""
-    },
-    {
-      "conword": "me",
-      "localword": "но",
-      "pos_id": "conjunction",
-      "definition": "но",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "",
-      "notes": ""
-    },
-    {
-      "conword": "ren",
-      "localword": "потому что",
-      "pos_id": "conjunction",
-      "definition": "потому что",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "",
-      "notes": ""
-    },
-    {
-      "conword": "kel",
-      "localword": "если / когда",
-      "pos_id": "conjunction",
-      "definition": "если / когда",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "",
-      "notes": ""
-    },
-    {
-      "conword": "su",
-      "localword": "чтобы / дабы",
-      "pos_id": "conjunction",
-      "definition": "чтобы / дабы",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "",
-      "notes": ""
-    },
-    {
-      "conword": "gin",
-      "localword": "как / подобно",
-      "pos_id": "conjunction",
-      "definition": "как / подобно",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "",
+      "etymology": "команда, редуцированный слог",
       "notes": ""
     }
   ],
   "word_formation": {
     "affixes": [
       {
-        "form": "-a",
+        "form": "-r",
         "affix_type": "suffix",
-        "meaning": "женский род (корень на гласную)",
+        "meaning": "множественность (vimus-r = люди)",
+        "applies_to": "all",
+        "notes": ""
+      },
+      {
+        "form": "-m",
+        "affix_type": "suffix",
+        "meaning": "маркер объекта/цели",
         "applies_to": "noun",
         "notes": ""
       },
       {
-        "form": "-u",
-        "affix_type": "suffix",
-        "meaning": "мужской род (корень на гласную)",
+        "form": "le ",
+        "affix_type": "prefix",
+        "meaning": "творительный падеж",
         "applies_to": "noun",
         "notes": ""
       },
       {
-        "form": "-o",
+        "form": "-ta",
         "affix_type": "suffix",
-        "meaning": "средний род (корень на гласную)",
+        "meaning": "настоящее время",
+        "applies_to": "verb",
+        "notes": ""
+      },
+      {
+        "form": "-tat",
+        "affix_type": "suffix",
+        "meaning": "прошедшее время",
+        "applies_to": "verb",
+        "notes": ""
+      },
+      {
+        "form": "a-",
+        "affix_type": "prefix",
+        "meaning": "будущее время (исключение)",
+        "applies_to": "verb",
+        "notes": ""
+      },
+      {
+        "form": "em-",
+        "affix_type": "prefix",
+        "meaning": "совершенный вид (исключение)",
+        "applies_to": "verb",
+        "notes": ""
+      },
+      {
+        "form": "to ",
+        "affix_type": "prefix",
+        "meaning": "инфинитив (частица)",
+        "applies_to": "verb",
+        "notes": ""
+      },
+      {
+        "form": "-t",
+        "affix_type": "suffix",
+        "meaning": "инфинитив (суффикс)",
+        "applies_to": "verb",
+        "notes": ""
+      },
+      {
+        "form": "am-",
+        "affix_type": "prefix",
+        "meaning": "притяжательность",
+        "applies_to": "pronoun",
+        "notes": ""
+      },
+      {
+        "form": "-is",
+        "affix_type": "suffix",
+        "meaning": "сравнительная степень",
+        "applies_to": "adjective",
+        "notes": ""
+      },
+      {
+        "form": "-os",
+        "affix_type": "suffix",
+        "meaning": "превосходная степень",
+        "applies_to": "adjective",
+        "notes": ""
+      },
+      {
+        "form": "-om",
+        "affix_type": "suffix",
+        "meaning": "приверженец/практик занятия",
         "applies_to": "noun",
         "notes": ""
       },
       {
         "form": "-ia",
         "affix_type": "suffix",
-        "meaning": "женский род (корень на согласную)",
+        "meaning": "широкое понятие/дисциплина (тамплиерский)",
         "applies_to": "noun",
         "notes": ""
       },
       {
-        "form": "-iu",
+        "form": "-el",
         "affix_type": "suffix",
-        "meaning": "мужской род (корень на согласную)",
+        "meaning": "уподобление «как X» (куртуазный, гэльский)",
         "applies_to": "noun",
-        "notes": ""
-      },
-      {
-        "form": "-io",
-        "affix_type": "suffix",
-        "meaning": "средний род (корень на согласную)",
-        "applies_to": "noun",
-        "notes": ""
-      },
-      {
-        "form": "a-",
-        "affix_type": "prefix",
-        "meaning": "прошедшее время",
-        "applies_to": "verb",
-        "notes": ""
-      },
-      {
-        "form": "i-",
-        "affix_type": "prefix",
-        "meaning": "будущее время",
-        "applies_to": "verb",
-        "notes": ""
-      },
-      {
-        "form": "lir-",
-        "affix_type": "prefix",
-        "meaning": "уменьшительно-ласкательный (перед глаголом)",
-        "applies_to": "verb",
-        "notes": ""
-      },
-      {
-        "form": "-ish",
-        "affix_type": "suffix",
-        "meaning": "множественное число",
-        "applies_to": "all",
         "notes": ""
       }
     ],
     "compound_rules": [
       {
         "pattern": "N+N→N",
-        "description": "словосложение; соединительной гласной нет, корни примыкают",
-        "example": "shaio+lario → море-поле"
+        "description": "словосложение без соединительной гласной",
+        "example": "vis+tar → vistar (сказание)"
       }
     ],
     "conversion_notes": "",
     "abbreviation_notes": "",
-    "notes": "родовая система: корень + гласная (-a/-u/-o) или согласный исход (-ia/-iu/-io)"
+    "notes": "Нулевая деривация: существительное становится глаголом через суффикс времени (tork → tork-tat «ранил», siena → siena-ta «больно»)"
   },
   "syntax": {
-    "basic_order": "SOV",
-    "alignment": "ergative-absolutive",
+    "basic_order": "SVO",
+    "alignment": "nominative-accusative",
     "split_ergativity": "",
     "head_direction": "head-final",
     "adj_position": "before",
     "gen_position": "after",
     "adposition_type": "preposition",
-    "question_formation": "intonation",
+    "question_formation": "particle",
     "negation_type": "particle",
-    "relative_clause": "pre-nominal",
+    "relative_clause": "nominalization",
     "agreement_notes": "",
-    "notes": "ПАЦИЕНС (эргатив) — АГЕНС (абсолютив) — ГЛАГОЛ; главный герой предложения — не тот, кто действует, а тот, ради кого действуют"
+    "notes": "падеж считывается из порядка слов SVO; -m маркирует объект, только когда иначе неясно подлежащее/дополнение; прямая речь вместо придаточных с «что»"
   },
   "pragmatics": {
     "deixis_spatial": "",
     "deixis_temporal": "",
-    "deixis_personal": "3 лица",
+    "deixis_personal": "3 лица + свой/чужой (nam/tsak)",
     "topic_marking": "",
     "focus_marking": "",
     "evidentiality": "none",
-    "politeness_levels": 2,
+    "politeness_levels": 1,
     "registers": [
       {
-        "name": "Клятва",
-        "description": "вечное время, без временного префикса"
+        "name": "Охотничий",
+        "description": "редуцированные команды: hei, alta, təi"
       }
     ],
     "discourse_markers": [
-      "na",
-      "me",
-      "ren"
+      "ət",
+      "oros"
     ],
-    "notes": "рыцарский культурный код: клятвы и признания стоят в вечном времени"
+    "notes": "семейно-родовой, скотоводческо-охотничий народ; соседние гэльские кланы — категория враждебной, но не злонамеренной природы (как погода или зверь)"
   },
   "writing": {
     "script_type": "alphabetic",
     "direction": "ltr",
-    "alphabet": "a b d e f g h i k l m n o p r s š t u v č ae",
-    "has_diacritics": true,
-    "diacritics_notes": "š, č",
+    "alphabet": "a r i o k t l m s e u ə p v sh n w h g f d b ts z",
+    "has_diacritics": false,
+    "diacritics_notes": "",
     "punctuation_notes": "",
     "numeral_system": "custom",
-    "orthography_notes": "фонетический принцип; ae — открытое [ɛ]"
+    "orthography_notes": "алфавит «ariok» назван по первым пяти буквам, отсортированным по частотности (корпус 75 слов, 262 звука). Диграфы sh и ts — самостоятельные фонемы; kh/ph/th — два раздельных звука каждый"
   },
   "word_unique": true,
   "pos_mandatory": true,
@@ -2444,8 +1789,8 @@
       "template": "CVC",
       "syl_min": 1,
       "syl_max": 1,
-      "cons": "p b t d k ɡ f v s z ʃ tʃ h m n r l",
-      "vowels": "a e i o u ɛ",
+      "cons": "k t p r s m n l v w h g f d b sh ts z",
+      "vowels": "a e i o u ə",
       "lang": "ru",
       "roots": []
     }
@@ -2455,57 +1800,25 @@
       "pos_id": "noun",
       "rules": [
         {
-          "form_name": "абсолютив",
-          "affix": "",
-          "affix_type": "suffix",
-          "infix_pos": 1,
-          "gram_tags": "",
-          "example": ""
-        },
-        {
-          "form_name": "эргатив",
-          "affix": "-ri",
-          "affix_type": "suffix",
-          "infix_pos": 1,
-          "gram_tags": "",
-          "example": ""
-        },
-        {
-          "form_name": "генитив",
-          "affix": "-as",
-          "affix_type": "suffix",
-          "infix_pos": 1,
-          "gram_tags": "",
-          "example": ""
-        },
-        {
-          "form_name": "датив",
-          "affix": "-ni",
-          "affix_type": "suffix",
-          "infix_pos": 1,
-          "gram_tags": "",
-          "example": ""
-        },
-        {
-          "form_name": "аблатив",
-          "affix": "-ta",
-          "affix_type": "suffix",
-          "infix_pos": 1,
-          "gram_tags": "",
-          "example": ""
-        },
-        {
-          "form_name": "комитатив",
-          "affix": "-da",
-          "affix_type": "suffix",
-          "infix_pos": 1,
-          "gram_tags": "",
-          "example": ""
-        },
-        {
           "form_name": "множественное",
-          "affix": "-ish",
+          "affix": "-r",
           "affix_type": "suffix",
+          "infix_pos": 1,
+          "gram_tags": "",
+          "example": ""
+        },
+        {
+          "form_name": "объект",
+          "affix": "-m",
+          "affix_type": "suffix",
+          "infix_pos": 1,
+          "gram_tags": "",
+          "example": ""
+        },
+        {
+          "form_name": "творительный",
+          "affix": "le ",
+          "affix_type": "prefix",
           "infix_pos": 1,
           "gram_tags": "",
           "example": ""
@@ -2516,7 +1829,23 @@
       "pos_id": "verb",
       "rules": [
         {
+          "form_name": "настоящее",
+          "affix": "-ta",
+          "affix_type": "suffix",
+          "infix_pos": 1,
+          "gram_tags": "",
+          "example": ""
+        },
+        {
           "form_name": "прошедшее",
+          "affix": "-tat",
+          "affix_type": "suffix",
+          "infix_pos": 1,
+          "gram_tags": "",
+          "example": ""
+        },
+        {
+          "form_name": "будущее",
           "affix": "a-",
           "affix_type": "prefix",
           "infix_pos": 1,
@@ -2524,33 +1853,17 @@
           "example": ""
         },
         {
-          "form_name": "будущее",
-          "affix": "i-",
+          "form_name": "совершенный вид",
+          "affix": "em-",
           "affix_type": "prefix",
           "infix_pos": 1,
           "gram_tags": "",
           "example": ""
         },
         {
-          "form_name": "1 л. ед.ч.",
-          "affix": "-ai",
-          "affix_type": "suffix",
-          "infix_pos": 1,
-          "gram_tags": "",
-          "example": ""
-        },
-        {
-          "form_name": "2 л. ед.ч.",
-          "affix": "-em",
-          "affix_type": "suffix",
-          "infix_pos": 1,
-          "gram_tags": "",
-          "example": ""
-        },
-        {
-          "form_name": "3 л. ед.ч.",
-          "affix": "-at",
-          "affix_type": "suffix",
+          "form_name": "инфинитив",
+          "affix": "to ",
+          "affix_type": "prefix",
           "infix_pos": 1,
           "gram_tags": "",
           "example": ""
