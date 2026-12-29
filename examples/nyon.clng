@@ -379,7 +379,11 @@
         "pos_class": "content",
         "notes": "",
         "applicable_cats": [
-          "Время"
+          "Время",
+          "Вид",
+          "Наклонение",
+          "Причастие",
+          "Деепричастие"
         ]
       },
       {
@@ -398,7 +402,9 @@
         "name_en": "Adverb",
         "pos_class": "content",
         "notes": "",
-        "applicable_cats": []
+        "applicable_cats": [
+          "Степень сравнения"
+        ]
       },
       {
         "id": "preposition",
@@ -451,21 +457,49 @@
             "abbr": "nom",
             "suffix": "",
             "suffixes": {},
-            "notes": "голый корень; падеж считывается из порядка слов SVO"
+            "notes": "кто? что? — голый корень; порядок SVO"
           },
           {
-            "name": "Объект / цель",
+            "name": "Аккузатив (объект)",
             "abbr": "acc",
             "suffix": "-m",
             "suffixes": {},
-            "notes": "маркер объекта (-m после гласной, -im после согласной), только когда иначе неясно подлежащее/дополнение"
+            "notes": "кого? что? ← mam «брать/есть»; -im после согласной"
+          },
+          {
+            "name": "Генитив",
+            "abbr": "gen",
+            "suffix": "-n",
+            "suffixes": {},
+            "notes": "кого? чего? чей? ← nam «свой»; -in после согласной"
+          },
+          {
+            "name": "Датив",
+            "abbr": "dat",
+            "suffix": "-l",
+            "suffixes": {},
+            "notes": "кому? чему? ← le «в руку»; -il после согласной"
           },
           {
             "name": "Творительный",
             "abbr": "ins",
             "suffix": "le ",
             "suffixes": {},
-            "notes": "частица le перед словом: le sheik = ножом"
+            "notes": "кем? чем? ← lekia «рукой»; частица le перед словом"
+          },
+          {
+            "name": "Предложный (локатив)",
+            "abbr": "prep",
+            "suffix": "-p",
+            "suffixes": {},
+            "notes": "о ком? где? ← pet «место»; -ip после согласной"
+          },
+          {
+            "name": "Звательный",
+            "abbr": "voc",
+            "suffix": "əi ",
+            "suffixes": {},
+            "notes": "обращение: частица əi перед именем (əi moami! «о мама!»)"
           }
         ],
         "notes": ""
@@ -500,21 +534,21 @@
             "abbr": "f",
             "suffix": "-a / -ia",
             "suffixes": {},
-            "notes": "родовая гласная -a; со связочной -i- → -ia. Куча старых слов на -a (kalpa кровь, olena рана, pasha зола, tork сыпь), производные/новые — на -ia (lekia рука, tsiria ночь, iania женщина; др. iana)"
+            "notes": "родовая гласная -a; со связочной -i- → -ia. Старые слова на голое -a (kalpa, olena, pasha), производные на -ia (lekia, tsiria, iania)"
           },
           {
             "name": "Мужской",
             "abbr": "m",
             "suffix": "-u / -iu",
             "suffixes": {},
-            "notes": "родовая гласная -u; со связкой -iu: iuliu мужчина"
+            "notes": "родовая гласная -u; со связкой -iu: iuliu"
           },
           {
             "name": "Средний",
             "abbr": "n",
             "suffix": "-o / -io",
             "suffixes": {},
-            "notes": "родовая гласная -o; со связкой -io: ionio трава"
+            "notes": "родовая гласная -o; со связкой -io: ionio"
           }
         ],
         "notes": ""
@@ -528,21 +562,119 @@
             "abbr": "pres",
             "suffix": "-i",
             "suffixes": {},
-            "notes": "ми sev-i = я хочу; настоящее как «сейчас и всегда»"
+            "notes": "mi sev-i = я хочу; «сейчас и всегда»"
           },
           {
             "name": "Прошедшее",
             "abbr": "past",
             "suffix": "-tat",
             "suffixes": {},
-            "notes": "mi sevitat = я хотел (рум. заимствование); связка -i- после согласной основы"
+            "notes": "mi sevitat = я хотел; связка -i- после согласной"
           },
           {
             "name": "Будущее",
             "abbr": "fut",
             "suffix": "-tar",
             "suffixes": {},
-            "notes": "mi sevitar = я буду хотеть; связка -i- после согласной основы"
+            "notes": "mi sevitar = я буду хотеть; связка -i- после согласной"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "name": "Вид",
+        "cat_type": "aspect",
+        "values": [
+          {
+            "name": "Несовершенный",
+            "abbr": "impf",
+            "suffix": "",
+            "suffixes": {},
+            "notes": "процесс без результата"
+          },
+          {
+            "name": "Совершенный",
+            "abbr": "perf",
+            "suffix": "a-",
+            "suffixes": {},
+            "notes": "← alta «рывок до конца»: a-mam съесть, a-rat дойти, a-sev захотеть"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "name": "Наклонение",
+        "cat_type": "mood",
+        "values": [
+          {
+            "name": "Индикатив",
+            "abbr": "ind",
+            "suffix": "",
+            "suffixes": {},
+            "notes": "изъявительное"
+          },
+          {
+            "name": "Императив",
+            "abbr": "imp",
+            "suffix": "",
+            "suffixes": {},
+            "notes": "голый корень или редуцированная команда: rat! иди!, hei! тихо!"
+          },
+          {
+            "name": "Кондиционал",
+            "abbr": "cond",
+            "suffix": " lə",
+            "suffixes": {},
+            "notes": "частица «бы» после глагола: mi sevitat lə = я хотел бы"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "name": "Причастие",
+        "cat_type": "participle",
+        "values": [
+          {
+            "name": "Действительное наст.",
+            "abbr": "ptcp.act.pres",
+            "suffix": "-an",
+            "suffixes": {},
+            "notes": "voran «говорящий»; адъективное, не согласуется"
+          },
+          {
+            "name": "Действительное прош.",
+            "abbr": "ptcp.act.past",
+            "suffix": "-ar",
+            "suffixes": {},
+            "notes": "vorar «говоривший»"
+          },
+          {
+            "name": "Страдательное",
+            "abbr": "ptcp.pass",
+            "suffix": "-at",
+            "suffixes": {},
+            "notes": "vorat «сказанный»"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "name": "Деепричастие",
+        "cat_type": "gerund",
+        "values": [
+          {
+            "name": "Настоящее",
+            "abbr": "ger.pres",
+            "suffix": "-iəm",
+            "suffixes": {},
+            "notes": "voriəm «говоря» (время -i + связка əm)"
+          },
+          {
+            "name": "Прошедшее",
+            "abbr": "ger.past",
+            "suffix": "-itəm",
+            "suffixes": {},
+            "notes": "voritəm «сказав»"
           }
         ],
         "notes": ""
@@ -563,14 +695,14 @@
             "abbr": "comp",
             "suffix": "-ion",
             "suffixes": {},
-            "notes": "не согласуется с существительным"
+            "notes": "не согласуется с существительным; у наречий — та же"
           },
           {
             "name": "Наивысшая",
             "abbr": "sup",
             "suffix": "-ərion",
             "suffixes": {},
-            "notes": "не согласуется с существительным"
+            "notes": "не согласуется с существительным; у наречий — та же"
           }
         ],
         "notes": ""
@@ -1407,7 +1539,7 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "«быть и» (дословно), «согласоваться со всем остальным»; инф. ishəm (ремонт стыка: *ishish)",
+      "etymology": "«быть и» (дословно), «согласоваться со всем остальным»; инф. ishəm; в быстрой речи клитика is, ласкательно ish-ish → ishch",
       "notes": "корень; время -i/-tat/-tar"
     },
     {
@@ -1661,19 +1793,6 @@
       "notes": ""
     },
     {
-      "conword": "le",
-      "localword": "творительный падеж (частица)",
-      "pos_id": "particle",
-      "definition": "творительный падеж (частица)",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "le sheik = ножом",
-      "notes": ""
-    },
-    {
       "conword": "oros",
       "localword": "только",
       "pos_id": "particle",
@@ -1688,9 +1807,9 @@
     },
     {
       "conword": "ət",
-      "localword": "нет / что",
+      "localword": "нет / что / не",
       "pos_id": "particle",
-      "definition": "нет / что",
+      "definition": "нет / что / не",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
@@ -1710,6 +1829,45 @@
       "gender": "",
       "animacy": "",
       "etymology": "вопросительный выдох",
+      "notes": ""
+    },
+    {
+      "conword": "lə",
+      "localword": "бы (кондиционал)",
+      "pos_id": "particle",
+      "definition": "бы (кондиционал)",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "частица перед глаголом: mi sevitat lə = я хотел бы",
+      "notes": ""
+    },
+    {
+      "conword": "ta",
+      "localword": "этот, эта, это",
+      "pos_id": "particle",
+      "definition": "этот, эта, это",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "указательное ← tup «здесь»",
+      "notes": ""
+    },
+    {
+      "conword": "əi",
+      "localword": "о! (звательная)",
+      "pos_id": "particle",
+      "definition": "о! (звательная)",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "частица-обращение: əi moami!",
       "notes": ""
     },
     {
@@ -1802,6 +1960,97 @@
       "animacy": "",
       "etymology": "команда, редуцированный слог",
       "notes": ""
+    },
+    {
+      "conword": "in",
+      "localword": "в (внутри)",
+      "pos_id": "preposition",
+      "definition": "в (внутри)",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "закрытый гул «ин»; +предложный",
+      "notes": "звукоподражательный предлог"
+    },
+    {
+      "conword": "əs",
+      "localword": "из, от",
+      "pos_id": "preposition",
+      "definition": "из, от",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "выдох наружу «ыс»; +генитив",
+      "notes": "звукоподражательный предлог"
+    },
+    {
+      "conword": "ke",
+      "localword": "к",
+      "pos_id": "preposition",
+      "definition": "к",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "толчок «ке»; +датив",
+      "notes": "звукоподражательный предлог"
+    },
+    {
+      "conword": "ro",
+      "localword": "на, над",
+      "pos_id": "preposition",
+      "definition": "на, над",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "вскид головы «ро!»; +предложный",
+      "notes": "звукоподражательный предлог"
+    },
+    {
+      "conword": "su",
+      "localword": "под",
+      "pos_id": "preposition",
+      "definition": "под",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "шёпот вниз «су»; +предложный",
+      "notes": "звукоподражательный предлог"
+    },
+    {
+      "conword": "tsa",
+      "localword": "через, сквозь",
+      "pos_id": "preposition",
+      "definition": "через, сквозь",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "свист «ца» сквозь щель; +аккузатив",
+      "notes": "звукоподражательный предлог"
+    },
+    {
+      "conword": "le",
+      "localword": "с, вместе (творительный)",
+      "pos_id": "preposition",
+      "definition": "с, вместе (творительный)",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "рукой (от lekia); +творительный",
+      "notes": "звукоподражательный предлог"
     },
     {
       "conword": "i",
