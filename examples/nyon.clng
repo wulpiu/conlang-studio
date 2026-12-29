@@ -2,7 +2,7 @@
   "name": "Ньонский (ariok)",
   "local_language": "Русский",
   "author": "Андрей Даница (Ренар Альба)",
-  "description": "Язык горного народа-изолята Ньон (королевство Альба, историческая Шотландия, 900–1286). База языка — то, как сами ньонцы озвучили мир: каждый корень восходит к звуку или образу (удар, скрип, кряхтение, стрекот сверчков), без индоевропейских корней. Инфинитив -ish; ключевые глаголы (быть, давать/делать) — на -əm.",
+  "description": "Язык горного народа-изолята Ньон (королевство Альба, историческая Шотландия, 900–1286). База языка — то, как сами ньонцы озвучили мир: каждый корень восходит к звуку или образу (удар, скрип, кряхтение, стрекот сверчков), без индоевропейских корней. Инфинитив -ish; инфинитив -ish; алломорф -əm — ремонт стыка после -h/-sh (ishəm, ehəm).",
   "version": "3.0",
   "phonology": {
     "vowels": [
@@ -528,9 +528,9 @@
           {
             "name": "Прошедшее",
             "abbr": "past",
-            "suffix": "-ta",
+            "suffix": "-tat",
             "suffixes": {},
-            "notes": "ми sev-ta = я хотел"
+            "notes": "mi sev-tat = я хотел (рум. заимствование)"
           },
           {
             "name": "Будущее",
@@ -1169,7 +1169,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "шептать внутри себя",
-      "notes": "корень; время -i/-ta/-tar"
+      "notes": "корень; время -i/-tat/-tar"
     },
     {
       "conword": "vis",
@@ -1182,7 +1182,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "острый взгляд",
-      "notes": "корень; время -i/-ta/-tar"
+      "notes": "корень; время -i/-tat/-tar"
     },
     {
       "conword": "vor",
@@ -1195,7 +1195,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "звук речи",
-      "notes": "корень; время -i/-ta/-tar"
+      "notes": "корень; время -i/-tat/-tar"
     },
     {
       "conword": "vrak",
@@ -1208,7 +1208,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "резкий звук прыжка-удара",
-      "notes": "корень; время -i/-ta/-tar"
+      "notes": "корень; время -i/-tat/-tar"
     },
     {
       "conword": "zash",
@@ -1221,7 +1221,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "резкий смертельный удар",
-      "notes": "корень; время -i/-ta/-tar"
+      "notes": "корень; время -i/-tat/-tar"
     },
     {
       "conword": "dar",
@@ -1234,7 +1234,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "держать в уме",
-      "notes": "корень; время -i/-ta/-tar"
+      "notes": "корень; время -i/-tat/-tar"
     },
     {
       "conword": "sev",
@@ -1246,8 +1246,8 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "кряхтение усилия; инф. sevish (полный) / sevəm (связочный)",
-      "notes": "корень; время -i/-ta/-tar"
+      "etymology": "кряхтение усилия; инф. sevish (обычный -ish)",
+      "notes": "корень; время -i/-tat/-tar"
     },
     {
       "conword": "kiras",
@@ -1260,7 +1260,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "жар страсти",
-      "notes": "корень; время -i/-ta/-tar"
+      "notes": "корень; время -i/-tat/-tar"
     },
     {
       "conword": "kor",
@@ -1273,7 +1273,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "скрип верёвки (korkis)",
-      "notes": "корень; время -i/-ta/-tar"
+      "notes": "корень; время -i/-tat/-tar"
     },
     {
       "conword": "lumo",
@@ -1286,7 +1286,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "тёплое гудение",
-      "notes": "корень; время -i/-ta/-tar"
+      "notes": "корень; время -i/-tat/-tar"
     },
     {
       "conword": "omo",
@@ -1299,7 +1299,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "ровное «ом» (тамплиерский слой)",
-      "notes": "корень; время -i/-ta/-tar"
+      "notes": "корень; время -i/-tat/-tar"
     },
     {
       "conword": "tar",
@@ -1312,7 +1312,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "корень «сила»",
-      "notes": "корень; время -i/-ta/-tar"
+      "notes": "корень; время -i/-tat/-tar"
     },
     {
       "conword": "ish",
@@ -1324,8 +1324,8 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "«быть и» (дословно), «согласоваться со всем остальным»; инф. ishəm / ishish",
-      "notes": "корень; время -i/-ta/-tar"
+      "etymology": "«быть и» (дословно), «согласоваться со всем остальным»; инф. ishəm (ремонт стыка: *ishish)",
+      "notes": "корень; время -i/-tat/-tar"
     },
     {
       "conword": "vek",
@@ -1338,7 +1338,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "звук высекания искры кремнём",
-      "notes": "корень; время -i/-ta/-tar"
+      "notes": "корень; время -i/-tat/-tar"
     },
     {
       "conword": "rat",
@@ -1351,7 +1351,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "топот ног по камню «рат-рат»",
-      "notes": "корень; время -i/-ta/-tar"
+      "notes": "корень; время -i/-tat/-tar"
     },
     {
       "conword": "mam",
@@ -1364,7 +1364,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "чавканье «мням»",
-      "notes": "корень; время -i/-ta/-tar"
+      "notes": "корень; время -i/-tat/-tar"
     },
     {
       "conword": "eh",
@@ -1376,8 +1376,8 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "короткое движение передачи; инф. ehəm / ehish",
-      "notes": "корень; время -i/-ta/-tar"
+      "etymology": "короткое движение передачи; инф. ehəm (ремонт стыка: *ehish)",
+      "notes": "корень; время -i/-tat/-tar"
     },
     {
       "conword": "mi",
@@ -1837,9 +1837,9 @@
         "notes": ""
       },
       {
-        "form": "-ta",
+        "form": "-tat",
         "affix_type": "suffix",
-        "meaning": "прошедшее время",
+        "meaning": "прошедшее время (mi sev-tat = я хотел)",
         "applies_to": "verb",
         "notes": ""
       },
@@ -1853,7 +1853,7 @@
       {
         "form": "-əm",
         "affix_type": "suffix",
-        "meaning": "связочный инфинитив ядровых глаголов: ishəm (быть), sevəm (хотеть), ehəm (давать/делать)",
+        "meaning": "алломорф инфинитива после -h/-sh: ishəm (быть), ehəm (давать/делать)",
         "applies_to": "verb",
         "notes": ""
       },
@@ -1916,7 +1916,7 @@
     ],
     "conversion_notes": "",
     "abbreviation_notes": "",
-    "notes": "Нулевая деривация: существительное становится глаголом через время — tork → tork-ta «ранил», siena → siena-i «больно»"
+    "notes": "Нулевая деривация: существительное становится глаголом через время — tork → tork-tat «ранил», siena → siena-i «больно»"
   },
   "syntax": {
     "basic_order": "SVO",
@@ -2028,7 +2028,7 @@
         },
         {
           "form_name": "прошедшее",
-          "affix": "-ta",
+          "affix": "-tat",
           "affix_type": "suffix",
           "infix_pos": 1,
           "gram_tags": "",

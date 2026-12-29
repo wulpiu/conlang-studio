@@ -5,18 +5,18 @@
 без индоевропейских корней; заимствования — только поздние исторические слои
 (тамплиерский, гэльский) и помечены как таковые.
 
-**Условные обозначения глосс:** НАСТ `-i` · ПРОШ `-ta` · БУД `-tar` · МН `-r`
-· ОБ `-m` (объект) · ТВОР `le` · ИНФ `-ish` · связ. инфинитив `-əm` (ядровые глаголы).
+**Условные обозначения глосс:** НАСТ `-i` · ПРОШ `-tat` · БУД `-tar` · МН `-r`
+· ОБ `-m` (объект) · ТВОР `le` · ИНФ `-ish` · алломорф `-əm` (после `-h`/`-sh`).
 
 | ключевой корень | значение | этимология (звуковой символизм) |
 |---|---|---|
 | `shain` | солнце, свет | сухое тёплое «шайн» |
 | `tsirk` | ночь | стрекотание сверчков «цирк-цирк» |
 | `lekia` | рука | хват, ладонь «ле-ки-а» |
-| `eh` | давать / делать / производить | короткое движение передачи (связ. инф. `ehəm`) |
-| `sev` | хотеть | кряхтение усилия (`sevish` / `sevəm`) |
-| `ish` | быть | «быть и», «согласоваться со всем остальным» (`ishəm`) |
-| `əm` | союз «и»; связка | шва — и «и», и инфинитив ядровых глаголов |
+| `eh` | давать / делать / производить | короткое движение передачи (инф. `ehəm`) |
+| `sev` | хотеть | кряхтение усилия (инф. `sevish`) |
+| `ish` | быть | «быть и», «согласоваться со всем остальным» (инф. `ishəm`) |
+| `əm` | союз «и»; связка | шва — и «и», и ремонт стыка в `ishəm`/`ehəm` |
 | `mam` | есть, кушать | чавканье |
 | `rat` | идти | топот ног по камню «рат-рат» |
 | `pak` | повсюду, далеко | разлетающийся шорох |
@@ -30,16 +30,16 @@
 **Ньонский**
 
 > 1. Lusk. Grəb nir. Tap-i.
-> 2. Vimus rat-ta. Hurn əp ish-ta tup.
-> 3. Vimus vor-ta: «Əp tup!»
-> 4. Vimus vis-ta hurn. Vimus sev-ta hurn.
-> 5. Vash! Fum! Urs vrak-ta vimus.
-> 6. Vimus vor-ta: «Təi!» Urs tar-ta.
-> 7. Vimus vek-ta trəsk. Trəsk ers-i.
-> 8. Le sheik vimus zash-ta urs. Kalpa. Tork.
-> 9. Pipi rat-ta. Pipi vis-ta tork. Siena.
-> 10. Pipi vor-ta: «Mi siena-i.»
-> 11. Vimus vor-ta: «Hei. Nəmi.»
+> 2. Vimus rat-tat. Hurn əp ish-tat tup.
+> 3. Vimus vor-tat: «Əp tup!»
+> 4. Vimus vis-tat hurn. Vimus sev-tat hurn.
+> 5. Vash! Fum! Urs vrak-tat vimus.
+> 6. Vimus vor-tat: «Təi!» Urs tar-tat.
+> 7. Vimus vek-tat trəsk. Trəsk ers-i.
+> 8. Le sheik vimus zash-tat urs. Kalpa. Tork.
+> 9. Pipi rat-tat. Pipi vis-tat tork. Siena.
+> 10. Pipi vor-tat: «Mi siena-i.»
+> 11. Vimus vor-tat: «Hei. Nəmi.»
 > 12. Miar nir trəsk. Pasha. Lusk.
 
 **Подстрочник**
@@ -74,12 +74,12 @@
 
 **Заметки**
 
-- Порядок SVO: `Vimus vis-ta hurn` — человек увидел оленя.
-- Время: настоящее `-i`, прошедшее `-ta`, будущее `-tar` (`rat-i` / `rat-ta` / `rat-tar`).
+- Порядок SVO: `Vimus vis-tat hurn` — человек увидел оленя.
+- Время: настоящее `-i`, прошедшее `-tat`, будущее `-tar` (`rat-i` / `rat-tat` / `rat-tar`).
 - Нулевая деривация (существительное → глагол): `ers` (огонь) → `ers-i` (горит),
   `siena` (боль) → `siena-i` (больно).
 - Творительный — аналитическая частица `le` перед словом: `le sheik` (ножом).
-- Копула `ish` в прошедшем: `əp ish-ta tup` = след был здесь.
+- Копула `ish` в прошедшем: `əp ish-tat tup` = след был здесь.
 - Команды — редуцированный (охотничий) слой: `hei`, `təi`, `nəmi`.
 
 ---
@@ -90,17 +90,17 @@
 
 **Ньонский**
 
-> 1. Ət ish-ta. Tak əm shor əm ers.
-> 2. Chari vor-ta: «Mi eh-i ers. Mi eh-i shor.»
-> 3. Ers phum-ta. Shor tap-ta. Grəb grəb-ta.
-> 4. Vimus ish-ta. Vimus tar-ta vis ers.
-> 5. Vimus sev-ta ers. Ers phum-ta vimus.
-> 6. Vimus vor-ta: «Ers aran. Ers nam.»
-> 7. Grath vor-ta: «Ers əm shor — chari.»
-> 8. Vimus vek-ta trəsk. Trəsk ers-i. Pasha.
+> 1. Ət ish-tat. Tak əm shor əm ers.
+> 2. Chari vor-tat: «Mi eh-i ers. Mi eh-i shor.»
+> 3. Ers phum-tat. Shor tap-tat. Grəb grəb-tat.
+> 4. Vimus ish-tat. Vimus tar-tat vis ers.
+> 5. Vimus sev-tat ers. Ers phum-tat vimus.
+> 6. Vimus vor-tat: «Ers aran. Ers nam.»
+> 7. Grath vor-tat: «Ers əm shor — chari.»
+> 8. Vimus vek-tat trəsk. Trəsk ers-i. Pasha.
 > 9. Nam amar. Nam vron. Nam vimus.
 > 10. Tsak nir. Tsak — fior, tap, urs.
-> 11. Vimus dar-ta: nam aran, tsak vash.
+> 11. Vimus dar-tat: nam aran, tsak vash.
 
 **Подстрочник**
 
@@ -132,7 +132,7 @@
 
 **Заметки**
 
-- Отрицание/«ничто» — частица `ət` перед сказуемым: `Ət ish-ta` = «не было».
+- Отрицание/«ничто» — частица `ət` перед сказуемым: `Ət ish-tat` = «не было».
 - Союз «и» — связка `əm`: `tak əm shor əm ers` (камень и вода и огонь).
   В тесных перечислениях допустим асиндетон: `fior, tap, urs`.
 - `chari` — сакральный (тамплиерский) корень «суть, дух, магия».
@@ -201,7 +201,7 @@
 > 6. Nam amar. Nam moami.
 > 7. Mi lumo-i wi. Mi omo-i wi.
 > 8. Lusk, shain nir.»
-> 9. Pipi ish-ta. Fior vor-ta. Ət vash.
+> 9. Pipi ish-tat. Fior vor-tat. Ət vash.
 
 **Подстрочник**
 
@@ -241,12 +241,12 @@
 **Ньонский**
 
 > 1. Lusk. Fum. Shain nir.
-> 2. Moami lusk-ta. Pipi rat-ta.
-> 3. Murg! Moami vek-ta trəsk. Pasha... ət.
-> 4. Moami mam-ta sharg. Pipi mam-ta. Aran!
-> 5. Papi vor-ta: «Mi rat-tar kor korkis. Mi rat-tar vek ers.»
+> 2. Moami lusk-tat. Pipi rat-tat.
+> 3. Murg! Moami vek-tat trəsk. Pasha... ət.
+> 4. Moami mam-tat sharg. Pipi mam-tat. Aran!
+> 5. Papi vor-tat: «Mi rat-tar kor korkis. Mi rat-tar vek ers.»
 > 6. Grath: «Nam vimus, nam lusk, nam aran.»
-> 7. Papi rat-ta. Moami mam-ta.
+> 7. Papi rat-tat. Moami mam-tat.
 > 8. Trəsk ers-i. Pasha ish-i. Lusk ish-i. Nam.
 
 **Подстрочник**
@@ -282,19 +282,18 @@
 
 ## Проработка: как согласован язык
 
-Ключевое решение — **два инфинитива**:
-
-1. **Общий `-ish`** — «что делать?»: `rat-ish` (идти), `mam-ish` (есть), `pav-ish` (дымить),
-   `sev-ish` (хотеть).
-2. **Связочный `-əm`** — только у трёх ядровых глаголов-связок, тех, что «согласуют
-   говорящего со всем остальным»: `ishəm` (быть), `sevəm` (хотеть, связочная форма),
-   `ehəm` (давать/делать). Сам шва `əm` — это «и / связка», поэтому такие инфинитивы
-   читаются как «X-и» (быть-и = быть вместе со всем).
+**Инфинитив** — один: `-ish` («что делать?»): `rat-ish` (идти), `mam-ish` (есть),
+`pav-ish` (дымить), `sev-ish` (хотеть). Но после основы на `-h`/`-sh` суффикс `-ish`
+дал бы уродливый стык (`*ishish`, `*ehish`), поэтому там выступает алломорф **`-əm`**:
+`ishəm` (быть), `ehəm` (давать/делать). То есть `-əm` — не отдельный инфинитив, а
+**ремонт стыка**: у глаголов на `-h`/`-sh` один и тот же шва гасит и повтор слога, и
+связку «и» (шва `əm` = «и»). Поэтому `хотеть` → `sevish` (обычный `-ish`, стык чистый),
+а `быть`/`давать` → `ishəm`/`ehəm`.
 
 **Грамматические решения, закреплённые текстами:**
 
-1. **Время** — суффиксы: настоящее `-i`, прошедшее `-ta`, будущее `-tar`
-   (`mi sev-i` я хочу · `mi sev-ta` я хотел · `mi sev-tar` я буду хотеть).
+1. **Время** — суффиксы: настоящее `-i`, прошедшее `-tat`, будущее `-tar`
+   (`mi sev-i` я хочу · `mi sev-tat` я хотел · `mi sev-tar` я буду хотеть).
    Форма глагола одна для всех лиц — по лицу/числу глагол не согласуется.
 2. **Союз «и»** — связка `əm` (`tak əm shor əm ers`); в тесных перечислениях — асиндетон.
 3. **Отрицание** — частица `ət`: отдельное слово (`ət tup` не здесь) или префикс
@@ -319,5 +318,5 @@
 
 - личные клитики при глаголе (есть ли `mi sev-i` → `sev-i-mi` в беглой речи);
 - вид (совершенный/несовершенный — в v3.0 не маркируется);
-- придаточные (пока только прямая речь `vor-ta: «…»`);
+- придаточные (пока только прямая речь `vor-tat: «…»`);
 - термины родства сверх `moami / papi / nana / tata` (брат, сестра).
