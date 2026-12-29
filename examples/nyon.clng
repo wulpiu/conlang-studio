@@ -1941,6 +1941,19 @@
       "notes": ""
     },
     {
+      "conword": "nəm",
+      "localword": "чем (при сравнении)",
+      "pos_id": "conjunction",
+      "definition": "чем (при сравнении)",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "носовой гул сравнения «н-м»; X lom-ion nəm Y = X больше, чем Y",
+      "notes": ""
+    },
+    {
       "conword": "hei",
       "localword": "тихо!",
       "pos_id": "interjection",
@@ -2630,7 +2643,7 @@
     "negation_type": "particle",
     "relative_clause": "nominalization",
     "agreement_notes": "",
-    "notes": "падеж считывается из порядка слов SVO; -m маркирует объект, только когда иначе неясно подлежащее/дополнение; прямая речь вместо придаточных с «что»"
+    "notes": "падеж считывается из порядка слов SVO; -m маркирует объект, только когда иначе неясно подлежащее/дополнение; прямая речь вместо придаточных с «что». Посессив «иметь» = датив + ish: mi-l ish-i amar «у меня есть дом» (букв. «мне есть дом»). Длительный вид = ish + деепричастие -iəm: mi ish-i voriəm «я (сейчас) говорю». Предложные местоимения сливаются: le mi → lemi «со мной», ke mi → kemi «ко мне», in mi → imi «во мне». Сравнение: X lom-ion nəm Y «X больше, чем Y»."
   },
   "pragmatics": {
     "deixis_spatial": "",
