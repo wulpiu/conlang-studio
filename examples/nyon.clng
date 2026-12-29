@@ -381,6 +381,7 @@
         "applicable_cats": [
           "Время",
           "Вид",
+          "Залог",
           "Наклонение",
           "Причастие",
           "Деепричастие"
@@ -598,6 +599,34 @@
             "suffix": "a-",
             "suffixes": {},
             "notes": "← alta «рывок до конца»: a-mam съесть, a-rat дойти, a-sev захотеть"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "name": "Залог",
+        "cat_type": "voice",
+        "values": [
+          {
+            "name": "Активный",
+            "abbr": "act",
+            "suffix": "",
+            "suffixes": {},
+            "notes": "действие от подлежащего"
+          },
+          {
+            "name": "Возвратный / средний",
+            "abbr": "refl",
+            "suffix": "-s",
+            "suffixes": {},
+            "notes": "← sas «себя»; -is после согласной: shoris мыться, visis видеться, eh-is делаться (медиопассив при неодуш.)"
+          },
+          {
+            "name": "Страдательный",
+            "abbr": "pass",
+            "suffix": "",
+            "suffixes": {},
+            "notes": "аналитически: страдательное причастие -at + копула ish; агенс в творительном le: amar ehat ish-i le vimus = дом строится человеком"
           }
         ],
         "notes": ""
@@ -1582,6 +1611,19 @@
       "notes": "корень; время -i/-tat/-tar"
     },
     {
+      "conword": "shor",
+      "localword": "мыть, поливать",
+      "pos_id": "verb",
+      "definition": "мыть, поливать",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "нулевая деривация от shor «вода»",
+      "notes": "корень; время -i/-tat/-tar"
+    },
+    {
       "conword": "eh",
       "localword": "давать, делать, производить",
       "pos_id": "verb",
@@ -1593,6 +1635,21 @@
       "animacy": "",
       "etymology": "короткое движение передачи; инф. ehəm (ремонт стыка: *ehish)",
       "notes": "корень; время -i/-tat/-tar"
+    },
+    {
+      "conword": "sas",
+      "localword": "себя",
+      "pos_id": "pronoun",
+      "definition": "себя",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {
+        "Число": "sg"
+      },
+      "gender": "",
+      "animacy": "",
+      "etymology": "тихий шелест самости «с-с» (возвратное)",
+      "notes": ""
     },
     {
       "conword": "mi",
@@ -2377,7 +2434,28 @@
       {
         "form": "-m",
         "affix_type": "suffix",
-        "meaning": "маркер объекта/цели (-m / -im после согласной)",
+        "meaning": "аккузатив (-m / -im; ← mam «брать»)",
+        "applies_to": "noun",
+        "notes": ""
+      },
+      {
+        "form": "-n",
+        "affix_type": "suffix",
+        "meaning": "генитив (-n / -in; ← nam «свой»)",
+        "applies_to": "noun",
+        "notes": ""
+      },
+      {
+        "form": "-l",
+        "affix_type": "suffix",
+        "meaning": "датив (-l / -il; ← le «в руку»)",
+        "applies_to": "noun",
+        "notes": ""
+      },
+      {
+        "form": "-p",
+        "affix_type": "suffix",
+        "meaning": "предложный (-p / -ip; ← pet «место»)",
         "applies_to": "noun",
         "notes": ""
       },
@@ -2413,6 +2491,41 @@
         "form": "-tar",
         "affix_type": "suffix",
         "meaning": "будущее время (mi sevitar; связка -i- после согласной)",
+        "applies_to": "verb",
+        "notes": ""
+      },
+      {
+        "form": "a-",
+        "affix_type": "prefix",
+        "meaning": "совершенный вид (← alta «рывок»): a-mam съесть",
+        "applies_to": "verb",
+        "notes": ""
+      },
+      {
+        "form": "-s",
+        "affix_type": "suffix",
+        "meaning": "возвратность/средний залог (-s / -is): shoris мыться, ehis делаться",
+        "applies_to": "verb",
+        "notes": ""
+      },
+      {
+        "form": "-an/-ar/-at",
+        "affix_type": "suffix",
+        "meaning": "причастия: -an говорящий, -ar говоривший, -at сказанный",
+        "applies_to": "verb",
+        "notes": ""
+      },
+      {
+        "form": "-iəm/-itəm",
+        "affix_type": "suffix",
+        "meaning": "деепричастия: -iəm говоря, -itəm сказав",
+        "applies_to": "verb",
+        "notes": ""
+      },
+      {
+        "form": "lə ",
+        "affix_type": "prefix",
+        "meaning": "кондиционал «бы» (mi sevitat lə = я хотел бы)",
         "applies_to": "verb",
         "notes": ""
       },
