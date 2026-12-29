@@ -1164,6 +1164,19 @@
       "notes": "звуковой символизм"
     },
     {
+      "conword": "diana",
+      "localword": "богиня",
+      "pos_id": "noun",
+      "definition": "богиня (исключение)",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "f",
+      "animacy": "",
+      "etymology": "исключение: жен. род на -a, а не -ia (нерегулярное слово)",
+      "notes": "звуковой символизм"
+    },
+    {
       "conword": "ionio",
       "localword": "трава",
       "pos_id": "noun",
