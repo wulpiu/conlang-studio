@@ -333,7 +333,7 @@
       "has_circumfixes": false,
       "has_transfixes": false,
       "has_clitics": true,
-      "reduplication": "none",
+      "reduplication": "full",
       "notes": ""
     },
     "morph_processes": [
@@ -1922,15 +1922,28 @@
     },
     {
       "conword": "numera",
-      "localword": "компьютер",
+      "localword": "компьютер (книжн.)",
       "pos_id": "noun",
-      "definition": "компьютер",
+      "definition": "компьютер (книжн.)",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "T: лат. numerus — числящая машина",
+      "etymology": "T: лат. numerus — «числящая»; книжный синоним",
+      "notes": "современный слой (tulpa)"
+    },
+    {
+      "conword": "virtak",
+      "localword": "компьютер (жив.)",
+      "pos_id": "noun",
+      "definition": "компьютер (жив.)",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "искон.: vir «думать» + tak «камень» — «думающий камень» (калька)",
       "notes": "современный слой (tulpa)"
     },
     {
@@ -2095,6 +2108,13 @@
         "affix_type": "prefix",
         "meaning": "притяжательность",
         "applies_to": "pronoun",
+        "notes": ""
+      },
+      {
+        "form": "V-V",
+        "affix_type": "prefix",
+        "meaning": "редупликация корня — интенсив/итератив: vor-vor «болтать», rat-rat «ходить туда-сюда»",
+        "applies_to": "verb",
         "notes": ""
       },
       {
