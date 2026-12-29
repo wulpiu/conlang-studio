@@ -13,7 +13,8 @@
 | ключевой корень | значение | этимология (звуковой символизм) |
 |---|---|---|
 | `shain` | солнце, свет | сухое тёплое «шайн» |
-| `tsirk` | ночь | стрекотание сверчков «цирк-цирк» |
+| `lux` | утро | рассвет «лю-кс» — свет, рассекающий тьму |
+| `tsiria` | ночь | стрекотание сверчков (tsi-ri) + `-a`; созвучно Ciri |
 | `lekia` | рука | хват, ладонь «ле-ки-а» |
 | `eh` | давать / делать / производить | короткое движение передачи (инф. `ehəm`) |
 | `sev` | хотеть | кряхтение усилия (инф. `sevish`) |
@@ -31,7 +32,7 @@
 
 **Ньонский**
 
-> 1. Lusk. Grəb nir. Tap-i.
+> 1. Lux. Grəb nir. Tap-i.
 > 2. Vimus ratitat. Hurn əp ishitat tup.
 > 3. Vimus voritat: «Əp tup!»
 > 4. Vimus visitat hurn. Vimus sevitat hurn.
@@ -42,7 +43,7 @@
 > 9. Pipi ratitat. Pipi visitat tork. Siena.
 > 10. Pipi voritat: «Mi siena-i.»
 > 11. Vimus voritat: «Hei. Nəmi.»
-> 12. Miar nir trəsk. Pasha. Lusk.
+> 12. Miar nir trəsk. Pasha. Lux.
 
 **Подстрочник**
 
@@ -196,13 +197,13 @@
 **Ньонский**
 
 > 1. Moami vor-i pipi:
-> 2. «Tsirk nir. Lusk nir.
+> 2. «Tsiria nir. Lux nir.
 > 3. Fior vor-i. Vron nir.
 > 4. Pipi shər-i. Pipi ish-i.
 > 5. Ət vash. Ət urs.
 > 6. Nam amar. Nam moami.
 > 7. Mi lumo-i wi. Mi omo-i wi.
-> 8. Lusk, shain nir.»
+> 8. Lux, shain nir.»
 > 9. Pipi ishitat. Fior voritat. Ət vash.
 
 **Подстрочник**
@@ -234,22 +235,22 @@
 - Три «любви» строго различаются: `lumo` (тёплая), `kiras` (страсть), `omo` (платоническая).
 - Объект-местоимение — прямое дополнение после глагола: `Mi lumo-i wi` (я тепло люблю тебя).
 - Настоящее `-i` в колыбельной несёт значение «всегда, вечно» (`fior vor-i` — ветер говорит всегда).
-- Ночь — `tsirk`, от стрекотания сверчков; солнце — `shain`.
+- Ночь — `tsiria`, от стрекотания сверчков; солнце — `shain`.
 
 ---
 
-## V. Быль — Lusk tup («Утро здесь»)
+## V. Быль — Lux tup («Утро здесь»)
 
 **Ньонский**
 
-> 1. Lusk. Fum. Shain nir.
-> 2. Moami luskitat. Pipi ratitat.
+> 1. Lux. Fum. Shain nir.
+> 2. Moami luxitat. Pipi ratitat.
 > 3. Murg! Moami vekitat trəsk. Pasha... ət.
 > 4. Moami mamitat sharg. Pipi mamitat. Aran!
 > 5. Papi voritat: «Mi ratitar kor korkis. Mi ratitar vek ers.»
-> 6. Grath: «Nam vimus, nam lusk, nam aran.»
+> 6. Grath: «Nam vimus, nam lux, nam aran.»
 > 7. Papi ratitat. Moami mamitat.
-> 8. Trəsk ers-i. Pasha ish-i. Lusk ish-i. Nam.
+> 8. Trəsk ers-i. Pasha ish-i. Lux ish-i. Nam.
 
 **Подстрочник**
 

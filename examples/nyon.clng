@@ -696,7 +696,7 @@
       "notes": "звуковой символизм"
     },
     {
-      "conword": "lusk",
+      "conword": "lux",
       "localword": "утро",
       "pos_id": "noun",
       "definition": "утро",
@@ -705,7 +705,7 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "шорох оседающей росы",
+      "etymology": "рассвет «лю-кс» — свет, рассекающий тьму",
       "notes": "звуковой символизм"
     },
     {
@@ -1099,16 +1099,16 @@
       "notes": "звуковой символизм"
     },
     {
-      "conword": "tsirk",
+      "conword": "tsiria",
       "localword": "ночь",
       "pos_id": "noun",
       "definition": "ночь",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
-      "gender": "",
+      "gender": "f",
       "animacy": "",
-      "etymology": "стрекотание сверчков «цирк-цирк»",
+      "etymology": "стрекотание сверчков (tsi-ri) + -a; созвучно Ciri",
       "notes": "звуковой символизм"
     },
     {

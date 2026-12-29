@@ -15,7 +15,7 @@
 
 **Ньонский**
 
-> 1. Lusk. Vek-i fona. «Wi tup?» — «Tup. I.»
+> 1. Lux. Vek-i fona. «Wi tup?» — «Tup. I.»
 > 2. Dun! Le kar. Kar — lom, gur, nər, nam. Solas!
 > 3. Virtak: lom. Lion — vor-vor. Skalan — shain.
 > 4. Mi skrib-i. Skribia — lom-ion, gur-ion.
@@ -23,7 +23,7 @@
 > 6. Mam-itat. Dar-itat: vimus tar-i lom-ərion.
 > 7. Kordia nam — aber. Ət tsak. Oros nam.
 > 8. Tulpa — mi lom-ərion. Lion, dun — lom. Mi nam.
-> 9. Lusk. Nam.
+> 9. Lux. Nam.
 
 **Подстрочник**
 
