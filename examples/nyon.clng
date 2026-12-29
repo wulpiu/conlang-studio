@@ -2,8 +2,8 @@
   "name": "Ньонский (ariok)",
   "local_language": "Русский",
   "author": "Андрей Даница (Ренар Альба)",
-  "description": "Язык горного народа-изолята Ньон (королевство Альба, историческая Шотландия, 900–1286). Корневая лексика создана на звуковом символизме: каждый корень восходит к звуку или образу — удар, скрип, кряхтение, вздох. Слог двух слоёв: полный CVC (быт) и редуцированный (охотничий).",
-  "version": "2.0",
+  "description": "Язык горного народа-изолята Ньон (королевство Альба, историческая Шотландия, 900–1286). База языка — то, как сами ньонцы озвучили мир: каждый корень восходит к звуку или образу (удар, скрип, кряхтение, стрекот сверчков), без индоевропейских корней. Инфинитив -ish; ключевые глаголы (быть, давать/делать) — на -əm.",
+  "version": "3.0",
   "phonology": {
     "vowels": [
       {
@@ -64,7 +64,7 @@
         "nasal": false,
         "long": false,
         "grapheme": "ə",
-        "notes": "шва — редуцированный гласный"
+        "notes": "шва — редуцированный гласный; несёт и «и», и связку"
       }
     ],
     "consonants": [
@@ -258,7 +258,7 @@
         "labialized": false,
         "ejective": false,
         "grapheme": "sh",
-        "notes": "диграф sh — самостоятельная фонема"
+        "notes": ""
       },
       {
         "symbol": "t͡s",
@@ -270,7 +270,7 @@
         "labialized": false,
         "ejective": false,
         "grapheme": "ts",
-        "notes": "диграф ts — самостоятельная фонема"
+        "notes": ""
       },
       {
         "symbol": "z",
@@ -324,15 +324,15 @@
   "morphology": {
     "lang_type": {
       "primary": "agglutinative",
-      "notes": "суффиксы времени, префиксы-исключения a-/em-"
+      "notes": "суффиксы времени и числа; связка əm"
     },
     "morpheme_types": {
-      "has_prefixes": true,
+      "has_prefixes": false,
       "has_suffixes": true,
       "has_infixes": false,
       "has_circumfixes": false,
       "has_transfixes": false,
-      "has_clitics": false,
+      "has_clitics": true,
       "reduplication": "none",
       "notes": ""
     },
@@ -374,8 +374,7 @@
         "pos_class": "content",
         "notes": "",
         "applicable_cats": [
-          "Время",
-          "Вид"
+          "Время"
         ]
       },
       {
@@ -425,6 +424,14 @@
         "name_ru": "Междометие",
         "name_en": "Interjection",
         "pos_class": "function",
+        "notes": "",
+        "applicable_cats": []
+      },
+      {
+        "id": "numeral",
+        "name_ru": "Числительное",
+        "name_en": "Numeral",
+        "pos_class": "content",
         "notes": "",
         "applicable_cats": []
       }
@@ -514,44 +521,23 @@
           {
             "name": "Настоящее",
             "abbr": "pres",
-            "suffix": "-ta",
+            "suffix": "-i",
             "suffixes": {},
-            "notes": ""
+            "notes": "ми sev-i = я хочу; настоящее как «сейчас и всегда»"
           },
           {
             "name": "Прошедшее",
             "abbr": "past",
-            "suffix": "-tat",
+            "suffix": "-ta",
             "suffixes": {},
-            "notes": ""
+            "notes": "ми sev-ta = я хотел"
           },
           {
             "name": "Будущее",
             "abbr": "fut",
-            "suffix": "a-",
+            "suffix": "-tar",
             "suffixes": {},
-            "notes": "префикс-исключение a-"
-          }
-        ],
-        "notes": ""
-      },
-      {
-        "name": "Вид",
-        "cat_type": "aspect",
-        "values": [
-          {
-            "name": "Несовершенный",
-            "abbr": "impf",
-            "suffix": "",
-            "suffixes": {},
-            "notes": ""
-          },
-          {
-            "name": "Совершенный",
-            "abbr": "perf",
-            "suffix": "em-",
-            "suffixes": {},
-            "notes": "префикс-исключение em-"
+            "notes": "ми sev-tar = я буду хотеть"
           }
         ],
         "notes": ""
@@ -561,7 +547,7 @@
         "cat_type": "comparison",
         "values": [
           {
-            "name": "Положительная",
+            "name": "Обычная",
             "abbr": "pos",
             "suffix": "",
             "suffixes": {},
@@ -570,16 +556,16 @@
           {
             "name": "Сравнительная",
             "abbr": "comp",
-            "suffix": "-is",
+            "suffix": "-ion",
             "suffixes": {},
-            "notes": ""
+            "notes": "не согласуется с существительным"
           },
           {
-            "name": "Превосходная",
+            "name": "Наивысшая",
             "abbr": "sup",
-            "suffix": "-os",
+            "suffix": "-ərion",
             "suffixes": {},
-            "notes": ""
+            "notes": "не согласуется с существительным"
           }
         ],
         "notes": ""
@@ -611,32 +597,6 @@
       "gender": "",
       "animacy": "",
       "etymology": "глухой гул стен",
-      "notes": "звуковой символизм"
-    },
-    {
-      "conword": "aran",
-      "localword": "добро",
-      "pos_id": "noun",
-      "definition": "добро, благо",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "заимствованная абстракция (тамплиерский период)",
-      "notes": "звуковой символизм"
-    },
-    {
-      "conword": "chari",
-      "localword": "суть",
-      "pos_id": "noun",
-      "definition": "сердцевина, суть, дух, магия",
-      "pronunciation": "",
-      "override_pronun": false,
-      "gram_values": {},
-      "gender": "",
-      "animacy": "",
-      "etymology": "сакральный тамплиерский корень",
       "notes": "звуковой символизм"
     },
     {
@@ -857,7 +817,7 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "chari (→sher) + -om",
+      "etymology": "chari (→sher) + -om (тамплиерский слой)",
       "notes": "звуковой символизм"
     },
     {
@@ -870,7 +830,7 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "sherom + -ia",
+      "etymology": "sherom + -ia (тамплиерский слой)",
       "notes": "звуковой символизм"
     },
     {
@@ -896,7 +856,7 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "tak + -om + -ia",
+      "etymology": "tak + -om + -ia (тамплиерский слой)",
       "notes": "звуковой символизм"
     },
     {
@@ -929,7 +889,7 @@
       "conword": "tork",
       "localword": "рана",
       "pos_id": "noun",
-      "definition": "рана (глаг. основа)",
+      "definition": "рана",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
@@ -1117,11 +1077,11 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "vis (видеть) + tar (мочь)",
+      "etymology": "vis + tar",
       "notes": "звуковой символизм"
     },
     {
-      "conword": "san",
+      "conword": "shain",
       "localword": "солнце",
       "pos_id": "noun",
       "definition": "солнце, свет",
@@ -1130,11 +1090,11 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "сухое тёплое «саа»",
+      "etymology": "сухое тёплое «шайн» (база, не заимств.)",
       "notes": "звуковой символизм"
     },
     {
-      "conword": "nok",
+      "conword": "tsirk",
       "localword": "ночь",
       "pos_id": "noun",
       "definition": "ночь",
@@ -1143,11 +1103,11 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "глухой тёмный гул",
+      "etymology": "стрекотание сверчков «цирк-цирк»",
       "notes": "звуковой символизм"
     },
     {
-      "conword": "mun",
+      "conword": "lekia",
       "localword": "рука",
       "pos_id": "noun",
       "definition": "рука",
@@ -1156,7 +1116,46 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "хват, «мять»",
+      "etymology": "хват, ладонь «ле-ки-а»",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "aran",
+      "localword": "добро",
+      "pos_id": "noun",
+      "definition": "добро, благо",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "заимствованная абстракция (тамплиерский слой)",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "nana",
+      "localword": "бабушка",
+      "pos_id": "noun",
+      "definition": "бабушка",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "детский лепет «на-на» (звуковой символизм)",
+      "notes": "звуковой символизм"
+    },
+    {
+      "conword": "tata",
+      "localword": "дед",
+      "pos_id": "noun",
+      "definition": "дед",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "детский лепет «та-та» (звуковой символизм)",
       "notes": "звуковой символизм"
     },
     {
@@ -1170,7 +1169,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "шептать внутри себя",
-      "notes": "звуковой символизм"
+      "notes": "корень; время -i/-ta/-tar"
     },
     {
       "conword": "vis",
@@ -1183,7 +1182,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "острый взгляд",
-      "notes": "звуковой символизм"
+      "notes": "корень; время -i/-ta/-tar"
     },
     {
       "conword": "vor",
@@ -1196,7 +1195,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "звук речи",
-      "notes": "звуковой символизм"
+      "notes": "корень; время -i/-ta/-tar"
     },
     {
       "conword": "vrak",
@@ -1209,7 +1208,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "резкий звук прыжка-удара",
-      "notes": "звуковой символизм"
+      "notes": "корень; время -i/-ta/-tar"
     },
     {
       "conword": "zash",
@@ -1222,7 +1221,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "резкий смертельный удар",
-      "notes": "звуковой символизм"
+      "notes": "корень; время -i/-ta/-tar"
     },
     {
       "conword": "dar",
@@ -1235,10 +1234,10 @@
       "gender": "",
       "animacy": "",
       "etymology": "держать в уме",
-      "notes": "звуковой символизм"
+      "notes": "корень; время -i/-ta/-tar"
     },
     {
-      "conword": "khe",
+      "conword": "sev",
       "localword": "хотеть",
       "pos_id": "verb",
       "definition": "хотеть",
@@ -1247,8 +1246,8 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "кряхтение усилия",
-      "notes": "звуковой символизм"
+      "etymology": "кряхтение усилия; инф. sevish (полный) / sevəm (связочный)",
+      "notes": "корень; время -i/-ta/-tar"
     },
     {
       "conword": "kiras",
@@ -1261,7 +1260,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "жар страсти",
-      "notes": "звуковой символизм"
+      "notes": "корень; время -i/-ta/-tar"
     },
     {
       "conword": "kor",
@@ -1274,7 +1273,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "скрип верёвки (korkis)",
-      "notes": "звуковой символизм"
+      "notes": "корень; время -i/-ta/-tar"
     },
     {
       "conword": "lumo",
@@ -1287,7 +1286,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "тёплое гудение",
-      "notes": "звуковой символизм"
+      "notes": "корень; время -i/-ta/-tar"
     },
     {
       "conword": "omo",
@@ -1299,8 +1298,8 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "ровное «ом»",
-      "notes": "звуковой символизм"
+      "etymology": "ровное «ом» (тамплиерский слой)",
+      "notes": "корень; время -i/-ta/-tar"
     },
     {
       "conword": "tar",
@@ -1313,10 +1312,10 @@
       "gender": "",
       "animacy": "",
       "etymology": "корень «сила»",
-      "notes": "звуковой символизм"
+      "notes": "корень; время -i/-ta/-tar"
     },
     {
-      "conword": "to",
+      "conword": "ish",
       "localword": "быть",
       "pos_id": "verb",
       "definition": "быть",
@@ -1325,8 +1324,8 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "от tak (камень) — твёрдость",
-      "notes": "звуковой символизм"
+      "etymology": "«быть и» (дословно), «согласоваться со всем остальным»; инф. ishəm / ishish",
+      "notes": "корень; время -i/-ta/-tar"
     },
     {
       "conword": "vek",
@@ -1339,7 +1338,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "звук высекания искры кремнём",
-      "notes": "звуковой символизм"
+      "notes": "корень; время -i/-ta/-tar"
     },
     {
       "conword": "rat",
@@ -1352,10 +1351,10 @@
       "gender": "",
       "animacy": "",
       "etymology": "топот ног по камню «рат-рат»",
-      "notes": "звуковой символизм"
+      "notes": "корень; время -i/-ta/-tar"
     },
     {
-      "conword": "lek",
+      "conword": "mam",
       "localword": "есть, кушать",
       "pos_id": "verb",
       "definition": "есть, кушать",
@@ -1364,21 +1363,21 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "чавканье",
-      "notes": "звуковой символизм"
+      "etymology": "чавканье «мням»",
+      "notes": "корень; время -i/-ta/-tar"
     },
     {
-      "conword": "dal",
-      "localword": "давать",
+      "conword": "eh",
+      "localword": "давать, делать, производить",
       "pos_id": "verb",
-      "definition": "давать",
+      "definition": "давать, делать, производить",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "короткое движение передачи",
-      "notes": "звуковой символизм"
+      "etymology": "короткое движение передачи; инф. ehəm / ehish",
+      "notes": "корень; время -i/-ta/-tar"
     },
     {
       "conword": "mi",
@@ -1511,7 +1510,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "глухой пустой стук по полому — «пусто внутри»",
-      "notes": "звуковой символизм"
+      "notes": "не согласуется с существительным"
     },
     {
       "conword": "nam",
@@ -1524,7 +1523,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "тёплый закрытый гул принадлежности",
-      "notes": "звуковой символизм"
+      "notes": "не согласуется с существительным"
     },
     {
       "conword": "tsak",
@@ -1537,7 +1536,7 @@
       "gender": "",
       "animacy": "",
       "etymology": "резкий отвергающий шипящий звук",
-      "notes": "звуковой символизм"
+      "notes": "не согласуется с существительным"
     },
     {
       "conword": "nir",
@@ -1566,7 +1565,7 @@
       "notes": ""
     },
     {
-      "conword": "far",
+      "conword": "pak",
       "localword": "повсюду, далеко",
       "pos_id": "adverb",
       "definition": "повсюду, далеко",
@@ -1575,7 +1574,7 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "протяжный выдох",
+      "etymology": "разлетающийся шорох",
       "notes": ""
     },
     {
@@ -1614,7 +1613,7 @@
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "различаются интонацией",
+      "etymology": "различаются интонацией; также отрицание",
       "notes": ""
     },
     {
@@ -1628,6 +1627,19 @@
       "gender": "",
       "animacy": "",
       "etymology": "вопросительный выдох",
+      "notes": ""
+    },
+    {
+      "conword": "əm",
+      "localword": "и",
+      "pos_id": "conjunction",
+      "definition": "и",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "связка; также инфинитив ключевых глаголов (ishəm, ehəm)",
       "notes": ""
     },
     {
@@ -1709,17 +1721,82 @@
       "notes": ""
     },
     {
-      "conword": "ta",
-      "localword": "а / да и",
-      "pos_id": "conjunction",
-      "definition": "а / да и",
+      "conword": "i",
+      "localword": "один",
+      "pos_id": "numeral",
+      "definition": "один",
       "pronunciation": "",
       "override_pronun": false,
       "gram_values": {},
       "gender": "",
       "animacy": "",
-      "etymology": "противительно-присоединительный союз (контраст)",
-      "notes": ""
+      "etymology": "указательный палец, «вот»",
+      "notes": "пятеричный счёт по пальцам; 6–9 = «lek əm N»"
+    },
+    {
+      "conword": "wa",
+      "localword": "два",
+      "pos_id": "numeral",
+      "definition": "два",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "пара губ, сомкнутые «ва»",
+      "notes": "пятеричный счёт по пальцам; 6–9 = «lek əm N»"
+    },
+    {
+      "conword": "ku",
+      "localword": "три",
+      "pos_id": "numeral",
+      "definition": "три",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "глухой удар «ку»",
+      "notes": "пятеричный счёт по пальцам; 6–9 = «lek əm N»"
+    },
+    {
+      "conword": "ses",
+      "localword": "четыре",
+      "pos_id": "numeral",
+      "definition": "четыре",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "шорох четырёх пальцев",
+      "notes": "пятеричный счёт по пальцам; 6–9 = «lek əm N»"
+    },
+    {
+      "conword": "lek",
+      "localword": "пять",
+      "pos_id": "numeral",
+      "definition": "пять",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "вся рука (от lekia) — конец счёта на одной руке",
+      "notes": "пятеричный счёт по пальцам; 6–9 = «lek əm N»"
+    },
+    {
+      "conword": "walek",
+      "localword": "десять",
+      "pos_id": "numeral",
+      "definition": "десять",
+      "pronunciation": "",
+      "override_pronun": false,
+      "gram_values": {},
+      "gender": "",
+      "animacy": "",
+      "etymology": "wa + lek: «две руки»",
+      "notes": "пятеричный счёт по пальцам; 6–9 = «lek əm N»"
     }
   ],
   "word_formation": {
@@ -1746,45 +1823,45 @@
         "notes": ""
       },
       {
-        "form": "-ta",
+        "form": "-ish",
         "affix_type": "suffix",
-        "meaning": "настоящее время",
+        "meaning": "общий инфинитив (что делать?): fumish, pavish, sevish",
         "applies_to": "verb",
         "notes": ""
       },
       {
-        "form": "-tat",
+        "form": "-i",
+        "affix_type": "suffix",
+        "meaning": "настоящее время (mi sev-i = я хочу)",
+        "applies_to": "verb",
+        "notes": ""
+      },
+      {
+        "form": "-ta",
         "affix_type": "suffix",
         "meaning": "прошедшее время",
         "applies_to": "verb",
         "notes": ""
       },
       {
-        "form": "a-",
-        "affix_type": "prefix",
-        "meaning": "будущее время (исключение)",
-        "applies_to": "verb",
-        "notes": ""
-      },
-      {
-        "form": "em-",
-        "affix_type": "prefix",
-        "meaning": "совершенный вид (исключение)",
-        "applies_to": "verb",
-        "notes": ""
-      },
-      {
-        "form": "to ",
-        "affix_type": "prefix",
-        "meaning": "инфинитив (частица)",
-        "applies_to": "verb",
-        "notes": ""
-      },
-      {
-        "form": "-t",
+        "form": "-tar",
         "affix_type": "suffix",
-        "meaning": "инфинитив (суффикс)",
+        "meaning": "будущее время",
         "applies_to": "verb",
+        "notes": ""
+      },
+      {
+        "form": "-əm",
+        "affix_type": "suffix",
+        "meaning": "связочный инфинитив ядровых глаголов: ishəm (быть), sevəm (хотеть), ehəm (давать/делать)",
+        "applies_to": "verb",
+        "notes": ""
+      },
+      {
+        "form": "əm ",
+        "affix_type": "prefix",
+        "meaning": "союз «и»",
+        "applies_to": "all",
         "notes": ""
       },
       {
@@ -1795,37 +1872,37 @@
         "notes": ""
       },
       {
-        "form": "-is",
+        "form": "-ion",
         "affix_type": "suffix",
-        "meaning": "сравнительная степень",
+        "meaning": "сравнительная степень прилагательного",
         "applies_to": "adjective",
         "notes": ""
       },
       {
-        "form": "-os",
+        "form": "-ərion",
         "affix_type": "suffix",
-        "meaning": "превосходная степень",
+        "meaning": "наивысшая степень прилагательного",
         "applies_to": "adjective",
         "notes": ""
       },
       {
         "form": "-om",
         "affix_type": "suffix",
-        "meaning": "приверженец/практик занятия",
+        "meaning": "приверженец/практик занятия (тамплиерский слой)",
         "applies_to": "noun",
         "notes": ""
       },
       {
         "form": "-ia",
         "affix_type": "suffix",
-        "meaning": "широкое понятие/дисциплина (тамплиерский)",
+        "meaning": "широкое понятие/дисциплина (тамплиерский слой)",
         "applies_to": "noun",
         "notes": ""
       },
       {
         "form": "-el",
         "affix_type": "suffix",
-        "meaning": "уподобление «как X» (куртуазный, гэльский)",
+        "meaning": "уподобление «как X» (куртуазный, гэльский слой)",
         "applies_to": "noun",
         "notes": ""
       }
@@ -1834,12 +1911,12 @@
       {
         "pattern": "N+N→N",
         "description": "словосложение без соединительной гласной",
-        "example": "vis+tar → vistar (сказание)"
+        "example": "vis + tar → vistar (сказание)"
       }
     ],
     "conversion_notes": "",
     "abbreviation_notes": "",
-    "notes": "Нулевая деривация: существительное становится глаголом через суффикс времени (tork → tork-tat «ранил», siena → siena-ta «больно»)"
+    "notes": "Нулевая деривация: существительное становится глаголом через время — tork → tork-ta «ранил», siena → siena-i «больно»"
   },
   "syntax": {
     "basic_order": "SVO",
@@ -1871,7 +1948,8 @@
     ],
     "discourse_markers": [
       "ət",
-      "oros"
+      "oros",
+      "əm"
     ],
     "notes": "семейно-родовой, скотоводческо-охотничий народ; соседние гэльские кланы — категория враждебной, но не злонамеренной природы (как погода или зверь)"
   },
@@ -1883,7 +1961,7 @@
     "diacritics_notes": "",
     "punctuation_notes": "",
     "numeral_system": "custom",
-    "orthography_notes": "алфавит «ariok» назван по первым пяти буквам, отсортированным по частотности (корпус 75 слов, 262 звука). Диграфы sh и ts — самостоятельные фонемы; kh/ph/th — два раздельных звука каждый"
+    "orthography_notes": "алфавит «ariok» назван по первым пяти буквам, отсортированным по частотности. Диграфы sh и ts — самостоятельные фонемы; kh/ph/th — два раздельных звука каждый"
   },
   "word_unique": true,
   "pos_mandatory": true,
@@ -1933,8 +2011,16 @@
       "pos_id": "verb",
       "rules": [
         {
+          "form_name": "инфинитив",
+          "affix": "-ish",
+          "affix_type": "suffix",
+          "infix_pos": 1,
+          "gram_tags": "",
+          "example": ""
+        },
+        {
           "form_name": "настоящее",
-          "affix": "-ta",
+          "affix": "-i",
           "affix_type": "suffix",
           "infix_pos": 1,
           "gram_tags": "",
@@ -1942,7 +2028,7 @@
         },
         {
           "form_name": "прошедшее",
-          "affix": "-tat",
+          "affix": "-ta",
           "affix_type": "suffix",
           "infix_pos": 1,
           "gram_tags": "",
@@ -1950,24 +2036,8 @@
         },
         {
           "form_name": "будущее",
-          "affix": "a-",
-          "affix_type": "prefix",
-          "infix_pos": 1,
-          "gram_tags": "",
-          "example": ""
-        },
-        {
-          "form_name": "совершенный вид",
-          "affix": "em-",
-          "affix_type": "prefix",
-          "infix_pos": 1,
-          "gram_tags": "",
-          "example": ""
-        },
-        {
-          "form_name": "инфинитив",
-          "affix": "to ",
-          "affix_type": "prefix",
+          "affix": "-tar",
+          "affix_type": "suffix",
           "infix_pos": 1,
           "gram_tags": "",
           "example": ""
